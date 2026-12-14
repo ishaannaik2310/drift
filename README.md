@@ -1,5 +1,7 @@
 # DRIFT · Version-aware evidence engineering
 
+[![Deterministic CI](https://github.com/ishaannaik2310/drift/actions/workflows/ci.yml/badge.svg)](https://github.com/ishaannaik2310/drift/actions/workflows/ci.yml)
+
 DRIFT is a Windows-native technical documentation retrieval system that answers supported Django questions with deterministic, source-grounded evidence. It is a v1.0 engineering release for bounded single-user local deployment—not a hosted product or a production-readiness claim.
 
 ![RAG Engineering Lab](docs/screenshots/engineering-lab.png)

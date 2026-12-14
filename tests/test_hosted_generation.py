@@ -9,7 +9,7 @@ from drift.corpus import PINS
 from drift.generation import ModelFailure, Passage
 from drift.groq_backend import (AttemptBudget, FreeQuota, GroqBackend, MARKER, MODEL, MODEL_PATH, check_model,
                                 groq_request, request_digest)
-from drift.index import Profile
+from drift.index import Profile, STORE
 from drift.literals import literal
 from drift.prose_experiment import check_proposal, prepare_public_prompt
 from evals.continue_groq import error_disposition
@@ -82,6 +82,7 @@ class HostedBoundary(unittest.TestCase):
         self.assertEqual(check_proposal(accepted, prompt)["status"], "prose_candidate")
 
     def test_full_plan_preserves_rows_filters_private_and_synthetic(self):
+        STORE.mkdir(exist_ok=True)
         matrix = plan(cases_for_run())
         self.assertEqual(len(matrix), 56)
         self.assertEqual(sum(p is not None for _, p in matrix), 40)

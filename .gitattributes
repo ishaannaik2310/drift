@@ -2,9 +2,13 @@
 fixtures/django/4.2.0/** -text
 fixtures/django/5.0.0/** -text
 fixtures/django/5.2.0/** -text
-# Keep the reviewed proposal, qualification inputs and their byte digests stable.
+# Keep the manifest, reviewed proposal, qualification inputs, and pinned byte digests stable.
+fixtures/django/manifest.json text eol=lf
 evals/*.json text eol=lf
 evals/*.jsonl text eol=lf
+requirements-*.txt text eol=lf
+drift/**/*.py text eol=lf
+evals/*.py text eol=lf
 
 # Preserve the exact bytes of pinned archival experiment receipts.
 evals/receipts/** -text
