@@ -1,0 +1,22 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "mode": "hosted",
+  "local_spend_inr": null,
+  "quota": {
+    "requests_per_minute": 10,
+    "requests_per_day": 100,
+    "tokens_per_minute": 8000,
+    "tokens_per_day": 200000,
+    "input_tokens_per_minute": 0,
+    "output_tokens_per_minute": 0
+  },
+  "account_plan": "operator_confirmed_free",
+  "calls_before": 0,
+  "calls_after": 15,
+  "candidate_calls": 15,
+  "source_pins": {
+    "evals/dev.jsonl": "cfddc46c2c305471d49a2379d3b6bf9fa369388cf3ca1aa8535932fba9088122",
+    "evals/generation-extension.dev.jsonl": "1f3cb78ec6ef7ae49c523447d0abae8f88d1b04564251d255870d4095ac6759c",
+    "fixtures/django/manifest.json": "e169501ef2226867a3ac13ead8139c2cc2c14bb3b4e695c21f8249d59138612a"
+  }
+}

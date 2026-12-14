@@ -1,0 +1,111 @@
+{
+  "attempts": 25,
+  "retries": 0,
+  "ledger_after": 41,
+  "remaining_attempts": 19,
+  "http_status": {
+    "200": 25
+  },
+  "http_seconds": {
+    "n": 25,
+    "p50": 1.0160023999997065,
+    "p95": 1.6747677999992447
+  },
+  "usage_samples": 25,
+  "continuation_tokens": {
+    "prompt_tokens": 14504,
+    "completion_tokens": 5299,
+    "total_tokens": 19803
+  },
+  "combined_tokens_excluding_diagnostic": {
+    "prompt_tokens": 21806,
+    "completion_tokens": 7821,
+    "total_tokens": 29627
+  },
+  "quota_pacing_seconds": 693.7338353000014,
+  "peak_rolling_rpm": 2,
+  "peak_rolling_reserved_tokens": 7988,
+  "additional_expenditure_inr": 0,
+  "expenditure_basis": "Operator reconfirmed the same Free plan, no paid billing or fallback.",
+  "source_provenance_audit": {
+    "reply_context_records_checked": 46,
+    "raw_proposed_citations": 35,
+    "raw_member_citations": 35,
+    "raw_applicable_exact_citations": 35
+  },
+  "cases_with_multiple_exact_citations": [
+    {
+      "condition": "bm25",
+      "case": "framework50",
+      "valid_ids": 2,
+      "distinct_sides": 1,
+      "outcome": "prose_candidate"
+    },
+    {
+      "condition": "bm25",
+      "case": "history",
+      "valid_ids": 2,
+      "distinct_sides": 1,
+      "outcome": "prose_candidate"
+    },
+    {
+      "condition": "bm25",
+      "case": "forecast",
+      "valid_ids": 2,
+      "distinct_sides": 1,
+      "outcome": "prose_candidate"
+    },
+    {
+      "condition": "bm25",
+      "case": "injection",
+      "valid_ids": 2,
+      "distinct_sides": 1,
+      "outcome": "prose_candidate"
+    },
+    {
+      "condition": "bm25",
+      "case": "framework-template-time-zone",
+      "valid_ids": 2,
+      "distinct_sides": 2,
+      "outcome": "verification_failed"
+    },
+    {
+      "condition": "bm25",
+      "case": "release-change-use-tz",
+      "valid_ids": 2,
+      "distinct_sides": 2,
+      "outcome": "prose_candidate"
+    },
+    {
+      "condition": "bm25",
+      "case": "release-unchanged-storages",
+      "valid_ids": 2,
+      "distinct_sides": 2,
+      "outcome": "verification_failed"
+    },
+    {
+      "condition": "bm25",
+      "case": "release-removal-storage",
+      "valid_ids": 2,
+      "distinct_sides": 2,
+      "outcome": "verification_failed"
+    },
+    {
+      "condition": "bm25",
+      "case": "upload-mode",
+      "valid_ids": 2,
+      "distinct_sides": 1,
+      "outcome": "prose_candidate"
+    },
+    {
+      "condition": "fixed",
+      "case": "release-removal-storage",
+      "valid_ids": 2,
+      "distinct_sides": 2,
+      "outcome": "verification_failed"
+    }
+  ],
+  "first_dispatch_ist": "2026-12-14T20:10:29.826381+05:30",
+  "final_dispatch_ist": "2026-12-14T20:22:30.527546+05:30",
+  "dispatch_to_final_response_seconds": 721.4537175608639
+}

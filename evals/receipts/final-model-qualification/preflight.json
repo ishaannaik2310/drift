@@ -1,0 +1,933 @@
+{
+  "status": "stopped_before_acquisition",
+  "reason": "insufficient_available_physical_memory",
+  "candidate": {
+    "base_repository": "Qwen/Qwen3-4B-Instruct-2507",
+    "base_reference_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "quantized_repository": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+    "quantized_revision": "18727206c51467496bfba014368bd0a30e97f411",
+    "filename": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+    "publisher_reported_sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+    "bytes": 2497281120,
+    "license": "Apache-2.0",
+    "downloaded_bytes": 0
+  },
+  "resident_memory_budget": {
+    "assumptions": {
+      "context_tokens": 2048,
+      "slots": 1,
+      "layers": 36,
+      "kv_heads": 8,
+      "head_dimensions": 128,
+      "kv_element_bytes": 2
+    },
+    "weights_bytes": 2497281120,
+    "kv_cache_estimated_bytes": 301989888,
+    "other_runtime_allowance_gib": 0.6,
+    "minimum_host_reserve_gib": 1.0,
+    "minimum_available_physical_gib_rounded": 4.25
+  },
+  "external_api_expenditure_inr": 0,
+  "candidate_inference_calls": 0,
+  "candidate_runtime_metrics": null,
+  "windows_memory_probe": {
+    "measured_at": "2026-12-14T19:19:15.086505+05:30",
+    "processor": "13th Gen Intel(R) Core(TM) i5-13500H",
+    "logical_processors": 16,
+    "architecture": "AMD64",
+    "windows": "10.0.26300",
+    "visible_ram_bytes": 16852705280,
+    "commit_limit_bytes": 26516381696,
+    "free_disk_bytes": 201260437504,
+    "runtime_version": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64",
+    "samples": [
+      {
+        "monotonic_seconds": 21342.968,
+        "available_physical_bytes": 3510689792,
+        "available_commit_bytes": 5960208384,
+        "memory_load_percent": 79
+      },
+      {
+        "monotonic_seconds": 21343.984,
+        "available_physical_bytes": 3515936768,
+        "available_commit_bytes": 5978398720,
+        "memory_load_percent": 79
+      },
+      {
+        "monotonic_seconds": 21344.984,
+        "available_physical_bytes": 3496095744,
+        "available_commit_bytes": 5963309056,
+        "memory_load_percent": 79
+      },
+      {
+        "monotonic_seconds": 21346.0,
+        "available_physical_bytes": 3576856576,
+        "available_commit_bytes": 6050742272,
+        "memory_load_percent": 78
+      },
+      {
+        "monotonic_seconds": 21347.0,
+        "available_physical_bytes": 3585265664,
+        "available_commit_bytes": 6064107520,
+        "memory_load_percent": 78
+      },
+      {
+        "monotonic_seconds": 21348.0,
+        "available_physical_bytes": 3577958400,
+        "available_commit_bytes": 6066413568,
+        "memory_load_percent": 78
+      },
+      {
+        "monotonic_seconds": 21349.0,
+        "available_physical_bytes": 3601444864,
+        "available_commit_bytes": 6071312384,
+        "memory_load_percent": 78
+      },
+      {
+        "monotonic_seconds": 21350.0,
+        "available_physical_bytes": 3532091392,
+        "available_commit_bytes": 6002458624,
+        "memory_load_percent": 79
+      },
+      {
+        "monotonic_seconds": 21351.0,
+        "available_physical_bytes": 3404242944,
+        "available_commit_bytes": 5872246784,
+        "memory_load_percent": 79
+      },
+      {
+        "monotonic_seconds": 21352.0,
+        "available_physical_bytes": 3320471552,
+        "available_commit_bytes": 5775015936,
+        "memory_load_percent": 80
+      },
+      {
+        "monotonic_seconds": 21353.0,
+        "available_physical_bytes": 3355287552,
+        "available_commit_bytes": 5816741888,
+        "memory_load_percent": 80
+      },
+      {
+        "monotonic_seconds": 21354.015,
+        "available_physical_bytes": 3328716800,
+        "available_commit_bytes": 5784846336,
+        "memory_load_percent": 80
+      },
+      {
+        "monotonic_seconds": 21355.015,
+        "available_physical_bytes": 3275878400,
+        "available_commit_bytes": 5747236864,
+        "memory_load_percent": 80
+      },
+      {
+        "monotonic_seconds": 21356.015,
+        "available_physical_bytes": 3312160768,
+        "available_commit_bytes": 5773463552,
+        "memory_load_percent": 80
+      },
+      {
+        "monotonic_seconds": 21357.015,
+        "available_physical_bytes": 3345235968,
+        "available_commit_bytes": 5805502464,
+        "memory_load_percent": 80
+      },
+      {
+        "monotonic_seconds": 21358.015,
+        "available_physical_bytes": 3358363648,
+        "available_commit_bytes": 5818257408,
+        "memory_load_percent": 80
+      },
+      {
+        "monotonic_seconds": 21359.015,
+        "available_physical_bytes": 3423232000,
+        "available_commit_bytes": 5905973248,
+        "memory_load_percent": 79
+      },
+      {
+        "monotonic_seconds": 21360.015,
+        "available_physical_bytes": 3469897728,
+        "available_commit_bytes": 5943037952,
+        "memory_load_percent": 79
+      },
+      {
+        "monotonic_seconds": 21361.015,
+        "available_physical_bytes": 3417726976,
+        "available_commit_bytes": 5899714560,
+        "memory_load_percent": 79
+      },
+      {
+        "monotonic_seconds": 21362.015,
+        "available_physical_bytes": 3304525824,
+        "available_commit_bytes": 5768851456,
+        "memory_load_percent": 80
+      },
+      {
+        "monotonic_seconds": 21363.015,
+        "available_physical_bytes": 3298668544,
+        "available_commit_bytes": 5768208384,
+        "memory_load_percent": 80
+      },
+      {
+        "monotonic_seconds": 21364.062,
+        "available_physical_bytes": 3270029312,
+        "available_commit_bytes": 5743775744,
+        "memory_load_percent": 80
+      },
+      {
+        "monotonic_seconds": 21365.062,
+        "available_physical_bytes": 3266625536,
+        "available_commit_bytes": 5731016704,
+        "memory_load_percent": 80
+      },
+      {
+        "monotonic_seconds": 21366.062,
+        "available_physical_bytes": 3281342464,
+        "available_commit_bytes": 5754986496,
+        "memory_load_percent": 80
+      },
+      {
+        "monotonic_seconds": 21367.062,
+        "available_physical_bytes": 3289243648,
+        "available_commit_bytes": 5766307840,
+        "memory_load_percent": 80
+      },
+      {
+        "monotonic_seconds": 21368.078,
+        "available_physical_bytes": 3349282816,
+        "available_commit_bytes": 5839835136,
+        "memory_load_percent": 80
+      },
+      {
+        "monotonic_seconds": 21369.093,
+        "available_physical_bytes": 3323572224,
+        "available_commit_bytes": 5816455168,
+        "memory_load_percent": 80
+      },
+      {
+        "monotonic_seconds": 21370.093,
+        "available_physical_bytes": 3360272384,
+        "available_commit_bytes": 5853196288,
+        "memory_load_percent": 80
+      },
+      {
+        "monotonic_seconds": 21371.093,
+        "available_physical_bytes": 3411730432,
+        "available_commit_bytes": 5913063424,
+        "memory_load_percent": 79
+      },
+      {
+        "monotonic_seconds": 21372.187,
+        "available_physical_bytes": 3394969600,
+        "available_commit_bytes": 5923741696,
+        "memory_load_percent": 79
+      },
+      {
+        "monotonic_seconds": 21373.203,
+        "available_physical_bytes": 3350695936,
+        "available_commit_bytes": 5925306368,
+        "memory_load_percent": 80
+      },
+      {
+        "monotonic_seconds": 21374.203,
+        "available_physical_bytes": 3393331200,
+        "available_commit_bytes": 5974966272,
+        "memory_load_percent": 79
+      },
+      {
+        "monotonic_seconds": 21375.203,
+        "available_physical_bytes": 3241324544,
+        "available_commit_bytes": 5810470912,
+        "memory_load_percent": 80
+      },
+      {
+        "monotonic_seconds": 21376.203,
+        "available_physical_bytes": 3060469760,
+        "available_commit_bytes": 5609275392,
+        "memory_load_percent": 81
+      },
+      {
+        "monotonic_seconds": 21377.203,
+        "available_physical_bytes": 3036987392,
+        "available_commit_bytes": 5581500416,
+        "memory_load_percent": 81
+      },
+      {
+        "monotonic_seconds": 21378.203,
+        "available_physical_bytes": 3013402624,
+        "available_commit_bytes": 5511360512,
+        "memory_load_percent": 82
+      },
+      {
+        "monotonic_seconds": 21379.234,
+        "available_physical_bytes": 3054153728,
+        "available_commit_bytes": 5507915776,
+        "memory_load_percent": 81
+      },
+      {
+        "monotonic_seconds": 21380.234,
+        "available_physical_bytes": 3082915840,
+        "available_commit_bytes": 5522874368,
+        "memory_load_percent": 81
+      },
+      {
+        "monotonic_seconds": 21381.234,
+        "available_physical_bytes": 3082948608,
+        "available_commit_bytes": 5523456000,
+        "memory_load_percent": 81
+      },
+      {
+        "monotonic_seconds": 21382.234,
+        "available_physical_bytes": 3085750272,
+        "available_commit_bytes": 5528018944,
+        "memory_load_percent": 81
+      },
+      {
+        "monotonic_seconds": 21383.234,
+        "available_physical_bytes": 3092705280,
+        "available_commit_bytes": 5525331968,
+        "memory_load_percent": 81
+      },
+      {
+        "monotonic_seconds": 21384.25,
+        "available_physical_bytes": 3063140352,
+        "available_commit_bytes": 5489573888,
+        "memory_load_percent": 81
+      },
+      {
+        "monotonic_seconds": 21385.25,
+        "available_physical_bytes": 3043024896,
+        "available_commit_bytes": 5459779584,
+        "memory_load_percent": 81
+      },
+      {
+        "monotonic_seconds": 21386.25,
+        "available_physical_bytes": 3032010752,
+        "available_commit_bytes": 5471469568,
+        "memory_load_percent": 82
+      },
+      {
+        "monotonic_seconds": 21387.25,
+        "available_physical_bytes": 3082567680,
+        "available_commit_bytes": 5516206080,
+        "memory_load_percent": 81
+      },
+      {
+        "monotonic_seconds": 21388.25,
+        "available_physical_bytes": 3082264576,
+        "available_commit_bytes": 5514788864,
+        "memory_load_percent": 81
+      }
+    ],
+    "paging_counter_samples": []
+  },
+  "windows_paging_probe": {
+    "source": "Windows PDH Get-Counter, separate preflight window, no inference",
+    "processor": {
+      "Name": "13th Gen Intel(R) Core(TM) i5-13500H",
+      "NumberOfCores": 12,
+      "NumberOfLogicalProcessors": 16
+    },
+    "samples": [
+      {
+        "sampled_at": "2026-12-14T19:20:10.3368043+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3341.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 15.973692925121618,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 2.9950674234603034,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:11.3415018+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3329.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 23.88250048585962,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 3.98041674764327,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:12.3564243+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3357.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:13.3719443+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3358.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 0.9848154263851947,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 0.9848154263851947,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:14.3818403+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3329.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 38.61618600406836,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 3.9606344619557294,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:15.3948574+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3347.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 22.709885751501712,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 2.9621590110654408,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:16.3995895+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3357.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:17.4088839+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3346.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 7.925877196458718,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 1.9814692991146794,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:18.4091717+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3348.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:19.4345482+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3380.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 15.607234577516062,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 0.9754521610947539,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:20.4362676+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3392.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:21.4504242+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3391.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 15.780174282162337,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 0.986260892635146,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:22.4576151+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3389.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 0.9930619725289267,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 0.9930619725289267,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:23.4691609+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3388.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 59.25990307055188,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 3.9506602047034587,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:24.4830560+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3390.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 15.783486862269447,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 1.9729358577836809,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:25.4978862+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3398.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:26.5128167+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3391.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 22.65768988695684,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 6.895818661247735,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:27.5198053+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3404.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:28.5341101+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3402.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      },
+      {
+        "sampled_at": "2026-12-14T19:20:29.5366802+05:30",
+        "readings": [
+          {
+            "counter": "available mbytes",
+            "rate": 3405.0,
+            "status": 0
+          },
+          {
+            "counter": "pages input/sec",
+            "rate": 0.9977740658365253,
+            "status": 0
+          },
+          {
+            "counter": "pages output/sec",
+            "rate": 0.0,
+            "status": 0
+          },
+          {
+            "counter": "page reads/sec",
+            "rate": 0.9977740658365253,
+            "status": 0
+          },
+          {
+            "counter": "page writes/sec",
+            "rate": 0.0,
+            "status": 0
+          }
+        ]
+      }
+    ]
+  }
+}

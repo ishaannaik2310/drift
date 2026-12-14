@@ -1,0 +1,20 @@
+{
+  "dense": {
+    "public_result_equal": true,
+    "public_candidates": 1,
+    "internal_candidates_before": 1,
+    "internal_candidates_after": 2,
+    "public_score_before": 0.7239638566970825,
+    "public_score_after": 0.7239638566970825,
+    "restricted_positive_control": true
+  },
+  "hybrid": {
+    "public_result_equal": true,
+    "public_candidates": 1,
+    "internal_candidates_before": 1,
+    "internal_candidates_after": 2,
+    "public_score_before": 0.7239638566970825,
+    "public_score_after": 0.7239638566970825,
+    "restricted_positive_control": true
+  }
+}

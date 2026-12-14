@@ -1,0 +1,23 @@
+{
+  "approved_scope": "Factual labels in the lexical expansion development dataset; behavioral expectations and new comparison labels are separate.",
+  "dataset": "evals/retrieval.dev.jsonl",
+  "dataset_sha256": "7a9025ebdd7beefb44c134d8cd83888c0cdcf5a058d59f69d60b2726ee305eea",
+  "manifest_sha256": "e169501ef2226867a3ac13ead8139c2cc2c14bb3b4e695c21f8249d59138612a",
+  "approved_previous_provisional_cases": [
+    "debug",
+    "zone",
+    "framework52",
+    "changed50",
+    "storage-old",
+    "storage-removed",
+    "overwrite-new",
+    "composite-new",
+    "memory42",
+    "memory52",
+    "upload-permissions",
+    "zone-paraphrase"
+  ],
+  "checked_case_span_references": 35,
+  "unique_checked_spans": 23,
+  "status": "factual_approval_recorded_all_pinned_spans_revalidated"
+}

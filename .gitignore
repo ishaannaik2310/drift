@@ -1,0 +1,4 @@
+__pycache__/
+.drift/
+# Rejected provisional held-out material; never publish accidentally.
+heldout/

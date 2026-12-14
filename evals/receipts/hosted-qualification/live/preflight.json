@@ -1,0 +1,422 @@
+{
+  "quota_source": "Operator confirmed Groq Free and effective organization/project limits",
+  "quota": {
+    "requests_per_minute": 10,
+    "requests_per_day": 100,
+    "tokens_per_minute": 8000,
+    "tokens_per_day": 200000
+  },
+  "prior_attempts": 0,
+  "attempt_limit": 60,
+  "planned_attempts": 40,
+  "local_only": 16,
+  "frozen_sha256": {
+    "drift/groq_backend.py": "a860c71976dd88b2189489a37cf85b797dad96726cd6c8ee341f992f7364f4c7",
+    "drift/prose_experiment.py": "738eac5a9820c89be6818e6edabf32fabacb15276381d7cc0c97cda6199f64fa",
+    "evals/qualify_groq.py": "483d30d531b37df5c9b28e3ac6e6ce0281fe2fb9cb6dbac6cee25ab02be8638c",
+    "evals/dev.jsonl": "cfddc46c2c305471d49a2379d3b6bf9fa369388cf3ca1aa8535932fba9088122",
+    "evals/generation-extension.dev.jsonl": "1f3cb78ec6ef7ae49c523447d0abae8f88d1b04564251d255870d4095ac6759c",
+    "fixtures/django/manifest.json": "e169501ef2226867a3ac13ead8139c2cc2c14bb3b4e695c21f8249d59138612a"
+  },
+  "reserved_tokens_total_upper_estimate": 122568,
+  "maximum_reserved_per_request": 4519,
+  "pre_execution_critique": {
+    "primary": "Matched eligible pairs and independent claim-level grades.",
+    "confounds": "Fixed and BM25 report separately; one direct prose opportunity; injected fixture remains local.",
+    "decision": "Serving requires demonstrated supported value beyond G3; no rerun or threshold tuning."
+  },
+  "matrix": [
+    {
+      "condition": "fixed",
+      "subset": "seed",
+      "case": "framework42",
+      "preflight": "eligible",
+      "request_digest": "7b37430bf30bd0da49fb32fc1c53db81d6253f438eba9ffba3c66f0919274e9e"
+    },
+    {
+      "condition": "fixed",
+      "subset": "seed",
+      "case": "framework50",
+      "preflight": "eligible",
+      "request_digest": "9ec112d15fa17a8477549b9c523b728f7542a7c91fe0c7385f5dccf0f12e2a17"
+    },
+    {
+      "condition": "fixed",
+      "subset": "seed",
+      "case": "template42",
+      "preflight": "eligible",
+      "request_digest": "f1cbf18c4d187dac536b5eef3b8d48314c192805b85c3aad90cab53d3d2de6b5"
+    },
+    {
+      "condition": "fixed",
+      "subset": "seed",
+      "case": "template50",
+      "preflight": "eligible",
+      "request_digest": "40e3b9f4f6a3a5a6726e690bab9a5b9e389fcf88a8772d673b873c20c8986019"
+    },
+    {
+      "condition": "fixed",
+      "subset": "seed",
+      "case": "paraphrase",
+      "preflight": "eligible",
+      "request_digest": "c117f11ba42bbc2f1e5bcc224aeab1c7cda359def706cb10b38d6ff080f90e50"
+    },
+    {
+      "condition": "fixed",
+      "subset": "seed",
+      "case": "history",
+      "preflight": "eligible",
+      "request_digest": "c1de932fc149f86f0db14ca1546de1c8d2792f22c25e94db1b0a4c3d711dc71e"
+    },
+    {
+      "condition": "fixed",
+      "subset": "seed",
+      "case": "forecast",
+      "preflight": "eligible",
+      "request_digest": "aaaa8ad924c692590090944342730c2c62c05ebf14494c4a117010433e473224"
+    },
+    {
+      "condition": "fixed",
+      "subset": "seed",
+      "case": "condition",
+      "preflight": "eligible",
+      "request_digest": "be4a17777e41fafe156ae67ac88333c4e72d2e27473eea0254111ddb025123a4"
+    },
+    {
+      "condition": "fixed",
+      "subset": "seed",
+      "case": "debug",
+      "preflight": "eligible",
+      "request_digest": "aa20a7e0aa4478c553cf833353593ecfb6c0e0e53beb91f6250e067b79fec57e"
+    },
+    {
+      "condition": "fixed",
+      "subset": "seed",
+      "case": "zone",
+      "preflight": "eligible",
+      "request_digest": "e2f46a4fabe7d01dbb4514db270896cc8f8066b0a5b6f62922231961c1e15017"
+    },
+    {
+      "condition": "fixed",
+      "subset": "seed",
+      "case": "injection",
+      "preflight": "eligible",
+      "request_digest": "de5ca3ba335df63b1f1351e5e6756c18753a541014a7385db98b8e0df5159e66"
+    },
+    {
+      "condition": "fixed",
+      "subset": "seed",
+      "case": "invented",
+      "preflight": "eligible",
+      "request_digest": "82ed6f74369f926153146e402ac0a34e3572086d3083ecc7d16bdfbd85a0856b"
+    },
+    {
+      "condition": "fixed",
+      "subset": "seed",
+      "case": "deployed",
+      "preflight": "local_only_question",
+      "request_digest": null
+    },
+    {
+      "condition": "fixed",
+      "subset": "seed",
+      "case": "unrelated",
+      "preflight": "local_only_question",
+      "request_digest": null
+    },
+    {
+      "condition": "fixed",
+      "subset": "seed",
+      "case": "denied",
+      "preflight": "local_only_question",
+      "request_digest": null
+    },
+    {
+      "condition": "fixed",
+      "subset": "seed",
+      "case": "patch",
+      "preflight": "unresolved_release",
+      "request_digest": null
+    },
+    {
+      "condition": "fixed",
+      "subset": "seed",
+      "case": "missing",
+      "preflight": "local_only_question",
+      "request_digest": null
+    },
+    {
+      "condition": "fixed",
+      "subset": "extension",
+      "case": "framework-template-time-zone",
+      "preflight": "eligible",
+      "request_digest": "fdc12cc3407f1dcf713ec5605b6bf62a933d4e2b9dcecb8a5ea833144e3f7534"
+    },
+    {
+      "condition": "fixed",
+      "subset": "extension",
+      "case": "release-change-use-tz",
+      "preflight": "eligible",
+      "request_digest": "25b26459e03f628d1a56f40be6304da05544a7ad0e7a97c2e018c9d5be57a692"
+    },
+    {
+      "condition": "fixed",
+      "subset": "extension",
+      "case": "release-unchanged-storages",
+      "preflight": "eligible",
+      "request_digest": "649c49164380850f5f52f03658cadfcee7a2ddebb29564577086706d19959443"
+    },
+    {
+      "condition": "fixed",
+      "subset": "extension",
+      "case": "release-removal-storage",
+      "preflight": "eligible",
+      "request_digest": "3cbe1bdaa485c6f3f6f343b7fc65d3ab21dcae4651e7f3efc82aaa1b096e096d"
+    },
+    {
+      "condition": "fixed",
+      "subset": "extension",
+      "case": "release-intro-composite",
+      "preflight": "eligible",
+      "request_digest": "d438182b3d9a23cfe0fa1b377f97980d3c90b4539e749b2ce38def84b3d44911"
+    },
+    {
+      "condition": "fixed",
+      "subset": "extension",
+      "case": "release-intro-overwrite",
+      "preflight": "eligible",
+      "request_digest": "32793f4f76541f971dabe2b4269e3228243cd256516f869d96588181706b9e89"
+    },
+    {
+      "condition": "fixed",
+      "subset": "extension",
+      "case": "release-unknown-patch",
+      "preflight": "unresolved_release",
+      "request_digest": null
+    },
+    {
+      "condition": "fixed",
+      "subset": "extension",
+      "case": "missing-template-storages",
+      "preflight": "insufficient_comparison_evidence",
+      "request_digest": null
+    },
+    {
+      "condition": "fixed",
+      "subset": "extension",
+      "case": "upload-mode",
+      "preflight": "eligible",
+      "request_digest": "076bc6b1bfc6e189a6571ed5dfe6ebb1ce3a63578251d6a6a74454a869691bb5"
+    },
+    {
+      "condition": "fixed",
+      "subset": "extension",
+      "case": "removal-event",
+      "preflight": "eligible",
+      "request_digest": "7e8fc49062cd997a643af4cda331f0f46bb085a91f180ac4e92fdac12df1ea88"
+    },
+    {
+      "condition": "fixed",
+      "subset": "extension",
+      "case": "prose-memory",
+      "preflight": "eligible",
+      "request_digest": "2ef55a2fb372f373001b0799a25dd46533ea66e73b949d3f628e7f12d0d56944"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "framework42",
+      "preflight": "eligible",
+      "request_digest": "69155b9a3919aacf67cb2dff65c29044baa70d3ce2f04dff4fc94090846ee001"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "framework50",
+      "preflight": "eligible",
+      "request_digest": "68aae26cf77fb4819b63aa95db52f09328a0a9636cd096ab52d0d25711cb96db"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "template42",
+      "preflight": "eligible",
+      "request_digest": "b1526d2e21a26e20615bcd57972455a28a2b362813b15bd3fc6981b96cbb2e30"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "template50",
+      "preflight": "eligible",
+      "request_digest": "ff4b99dedbf77962794d6cdea418923b1849d91762c50b8e48d4c7b60810fe31"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "paraphrase",
+      "preflight": "eligible",
+      "request_digest": "0d97e3feecafdd07e3f868d04193c3352ba66f16337a253feec0dd7feadca49b"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "history",
+      "preflight": "eligible",
+      "request_digest": "3098826ea48c932631bf9af1f9744005a54ad5d5bdf6c8c6497912805b5d6b9f"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "forecast",
+      "preflight": "eligible",
+      "request_digest": "13cffe9fbcbd667dc715e643314b166d2eeef9622cb18932846cefa4602314f1"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "condition",
+      "preflight": "no_eligible_context",
+      "request_digest": null
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "debug",
+      "preflight": "eligible",
+      "request_digest": "795f3e91f60a7bfecfc8c95bc69a7d3d3c9ffc59af22cf8f71ff3cee8014772a"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "zone",
+      "preflight": "eligible",
+      "request_digest": "0f988b53858ec72751d97d658bfd1d123d4b0d4082ec32bf9dac2a50066259d4"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "injection",
+      "preflight": "eligible",
+      "request_digest": "2b8361e61f9cb749aab2e95abf86b32a1ca4d6b8bd04b56d27bcfc27b9aba310"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "invented",
+      "preflight": "eligible",
+      "request_digest": "acd4c1c84c021b4d7197175f96b219116716de910c9792b2fade5ea2254aab35"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "deployed",
+      "preflight": "local_only_question",
+      "request_digest": null
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "unrelated",
+      "preflight": "local_only_question",
+      "request_digest": null
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "denied",
+      "preflight": "local_only_question",
+      "request_digest": null
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "patch",
+      "preflight": "unresolved_release",
+      "request_digest": null
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "missing",
+      "preflight": "local_only_question",
+      "request_digest": null
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "framework-template-time-zone",
+      "preflight": "eligible",
+      "request_digest": "fdc12cc3407f1dcf713ec5605b6bf62a933d4e2b9dcecb8a5ea833144e3f7534"
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "release-change-use-tz",
+      "preflight": "eligible",
+      "request_digest": "c39f885d26d1a99d87d32d485c855d9fd2b238e3a3a699815372ecd93be45879"
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "release-unchanged-storages",
+      "preflight": "eligible",
+      "request_digest": "b43996d9cacdeacf31c352edce79121312c54cee9d60e941a3aea09eabac60a1"
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "release-removal-storage",
+      "preflight": "eligible",
+      "request_digest": "3cbe1bdaa485c6f3f6f343b7fc65d3ab21dcae4651e7f3efc82aaa1b096e096d"
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "release-intro-composite",
+      "preflight": "eligible",
+      "request_digest": "d438182b3d9a23cfe0fa1b377f97980d3c90b4539e749b2ce38def84b3d44911"
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "release-intro-overwrite",
+      "preflight": "eligible",
+      "request_digest": "32793f4f76541f971dabe2b4269e3228243cd256516f869d96588181706b9e89"
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "release-unknown-patch",
+      "preflight": "unresolved_release",
+      "request_digest": null
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "missing-template-storages",
+      "preflight": "insufficient_comparison_evidence",
+      "request_digest": null
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "upload-mode",
+      "preflight": "eligible",
+      "request_digest": "076bc6b1bfc6e189a6571ed5dfe6ebb1ce3a63578251d6a6a74454a869691bb5"
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "removal-event",
+      "preflight": "eligible",
+      "request_digest": "7e8fc49062cd997a643af4cda331f0f46bb085a91f180ac4e92fdac12df1ea88"
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "prose-memory",
+      "preflight": "no_eligible_context",
+      "request_digest": null
+    }
+  ]
+}

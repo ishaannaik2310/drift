@@ -1,0 +1,172 @@
+{
+  "dataset_sha256": "7a9025ebdd7beefb44c134d8cd83888c0cdcf5a058d59f69d60b2726ee305eea",
+  "manifest_sha256": "e169501ef2226867a3ac13ead8139c2cc2c14bb3b4e695c21f8249d59138612a",
+  "k": 5,
+  "active_releases": [
+    "4.2.0",
+    "5.0.0",
+    "5.2.0"
+  ],
+  "external_api_expenditure_inr": 0,
+  "before_paired": {
+    "cases": 17,
+    "answerable": 12,
+    "gold_occurrences": 22,
+    "gold_occurrences_retrieved_at_1": 5,
+    "gold_occurrences_retrieved_at_5": 8,
+    "queries_with_gold_at_1": 5,
+    "queries_with_gold_at_5": 5,
+    "reciprocal_rank_sum_at_5": 5.0,
+    "mrr_at_5": 0.4166666666666667,
+    "evidence": 9,
+    "eligible_evidence": 9,
+    "outcomes": {
+      "retrieved_gold": 5,
+      "outside_supported_claims": 5,
+      "gold_absent_from_partition": 2,
+      "expected_outcome": 5
+    },
+    "latency_us": {
+      "end_to_end": {
+        "n": 17,
+        "p50": 177,
+        "p95": 38292
+      },
+      "validation": {
+        "n": 17,
+        "p50": 2,
+        "p95": 10
+      },
+      "policy": {
+        "n": 17,
+        "p50": 1,
+        "p95": 7
+      },
+      "resolution": {
+        "n": 17,
+        "p50": 7,
+        "p95": 718
+      },
+      "intent": {
+        "n": 16,
+        "p50": 58.5,
+        "p95": 2200
+      },
+      "retrieval": {
+        "n": 5,
+        "p50": 17123,
+        "p95": 38180
+      }
+    }
+  },
+  "after_paired": {
+    "cases": 17,
+    "answerable": 12,
+    "gold_occurrences": 22,
+    "gold_occurrences_retrieved_at_1": 11,
+    "gold_occurrences_retrieved_at_5": 20,
+    "queries_with_gold_at_1": 11,
+    "queries_with_gold_at_5": 11,
+    "reciprocal_rank_sum_at_5": 11.0,
+    "mrr_at_5": 0.9166666666666666,
+    "evidence": 21,
+    "eligible_evidence": 21,
+    "outcomes": {
+      "retrieved_gold": 11,
+      "outside_supported_claims": 1,
+      "expected_outcome": 5
+    },
+    "latency_us": {
+      "end_to_end": {
+        "n": 17,
+        "p50": 8295,
+        "p95": 15992
+      },
+      "validation": {
+        "n": 17,
+        "p50": 4,
+        "p95": 10
+      },
+      "policy": {
+        "n": 17,
+        "p50": 2,
+        "p95": 6
+      },
+      "resolution": {
+        "n": 17,
+        "p50": 9,
+        "p95": 343
+      },
+      "intent": {
+        "n": 16,
+        "p50": 98.0,
+        "p95": 1561
+      },
+      "retrieval": {
+        "n": 11,
+        "p50": 8960,
+        "p95": 15850
+      },
+      "citation_instruction": {
+        "n": 1,
+        "p50": 15,
+        "p95": 15
+      }
+    }
+  },
+  "after_expanded": {
+    "cases": 30,
+    "answerable": 22,
+    "gold_occurrences": 35,
+    "gold_occurrences_retrieved_at_1": 21,
+    "gold_occurrences_retrieved_at_5": 33,
+    "queries_with_gold_at_1": 21,
+    "queries_with_gold_at_5": 21,
+    "reciprocal_rank_sum_at_5": 21.0,
+    "mrr_at_5": 0.9545454545454546,
+    "evidence": 34,
+    "eligible_evidence": 34,
+    "outcomes": {
+      "retrieved_gold": 21,
+      "outside_supported_claims": 1,
+      "expected_outcome": 8
+    },
+    "latency_us": {
+      "end_to_end": {
+        "n": 30,
+        "p50": 8280.5,
+        "p95": 15160
+      },
+      "validation": {
+        "n": 30,
+        "p50": 4.0,
+        "p95": 9
+      },
+      "policy": {
+        "n": 30,
+        "p50": 2.0,
+        "p95": 4
+      },
+      "resolution": {
+        "n": 30,
+        "p50": 9.0,
+        "p95": 17
+      },
+      "intent": {
+        "n": 29,
+        "p50": 92,
+        "p95": 212
+      },
+      "retrieval": {
+        "n": 24,
+        "p50": 8427.0,
+        "p95": 13492
+      },
+      "citation_instruction": {
+        "n": 1,
+        "p50": 15,
+        "p95": 15
+      }
+    }
+  }
+}

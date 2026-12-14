@@ -1,0 +1,16 @@
+{
+  "runtime": "b13171",
+  "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+  "context": 2048,
+  "max_tokens": 160,
+  "threads": 6,
+  "batch": 128,
+  "seed": 42,
+  "startup_seconds": 90,
+  "request_seconds": 45,
+  "order": [
+    "fixed",
+    "bm25"
+  ],
+  "split": "development"
+}

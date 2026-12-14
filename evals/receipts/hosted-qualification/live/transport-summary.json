@@ -1,0 +1,45 @@
+{
+  "http_attempts": 15,
+  "http_status_counts": {
+    "200": 14,
+    "400": 1
+  },
+  "http_seconds": {
+    "n": 15,
+    "p50": 0.9840106999981799,
+    "p95": 1.746129799998016
+  },
+  "success_http_seconds": {
+    "n": 14,
+    "p50": 0.9656357000003482,
+    "p95": 1.3510382000022219
+  },
+  "observed_token_usage": {
+    "prompt_tokens": 7302,
+    "completion_tokens": 2522,
+    "total_tokens": 9824
+  },
+  "observed_usage_samples": 14,
+  "initial_dispatch_ist": "2026-12-14T19:52:08.854748+05:30",
+  "last_dispatch_ist": "2026-12-14T19:59:09.238559+05:30",
+  "interval_first_to_last_response_seconds": 422.12994127384445,
+  "peak_local_rolling_requests_per_minute": 2,
+  "peak_local_rolling_reserved_tokens_per_minute": 7988,
+  "total_reserved_tokens": 45507,
+  "local_pacing_seconds": 406.6533832999994,
+  "ledger_attempts_after": 15,
+  "inference_attempt_cap": 60,
+  "retry_attempts": 0,
+  "additional_expenditure_inr": 0,
+  "expenditure_basis": "Operator-confirmed Free organization/project; no plan, billing or paid-fallback changes. No independent invoice check.",
+  "stop": {
+    "subset": "extension",
+    "condition": "fixed",
+    "case": "release-unchanged-storages",
+    "outcome": "provider_rejected_schema_or_request",
+    "http_status": 400,
+    "provider_error_body_retained": false,
+    "remaining_request_header": 85
+  },
+  "unattempted_eligible": 25
+}

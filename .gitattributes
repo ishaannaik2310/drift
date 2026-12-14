@@ -1,0 +1,10 @@
+# Preserve the exact upstream Git blob bytes on Windows.
+fixtures/django/4.2.0/** -text
+fixtures/django/5.0.0/** -text
+fixtures/django/5.2.0/** -text
+# Keep the reviewed proposal, qualification inputs and their byte digests stable.
+evals/*.json text eol=lf
+evals/*.jsonl text eol=lf
+
+# Preserve the exact bytes of pinned archival experiment receipts.
+evals/receipts/** -text

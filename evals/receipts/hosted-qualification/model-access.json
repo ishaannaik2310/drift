@@ -1,0 +1,9 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "method": "GET",
+  "model_access": "available",
+  "account_plan_and_effective_quota": "unverified",
+  "inference_requests": 0,
+  "additional_expenditure_inr": 0
+}

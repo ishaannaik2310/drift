@@ -1,0 +1,14 @@
+{
+  "review": "provisional_document_inspection_with_independent_kun_review",
+  "case": "release-unchanged-storages",
+  "result_file_sha256": "0a275efb63b233854a48327c4277eafe948989c4775f38ebf72947bea4062f54",
+  "factually_correct_claims": 1,
+  "material_claims": 1,
+  "semantically_supported_by_cited_passage": 0,
+  "exact_quote_citations": 1,
+  "proposed_citations": 1,
+  "cross_release_attribution_failures": 1,
+  "wrong_technical_value_or_event": 0,
+  "typed_values_match_gold": 2,
+  "note": "Both pinned dictionaries are identical. The exact 4.2 citation cannot establish the 5.2 side."
+}

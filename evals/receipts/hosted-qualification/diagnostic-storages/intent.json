@@ -1,0 +1,22 @@
+{
+  "original_provider_request_id": "req_01m9tfa5stezjs6njd9s25gvbz",
+  "original_request_id_source": "operator_console",
+  "original_status": 400,
+  "condition": "fixed",
+  "subset": "extension",
+  "case": "release-unchanged-storages",
+  "request_digest": "649c49164380850f5f52f03658cadfcee7a2ddebb29564577086706d19959443",
+  "serialized_request_bytes": 3751,
+  "ledger_before": 15,
+  "budget_cap": 60,
+  "original_files_sha256": {
+    "matched-comparison.json": "7966dbb8d1ffae378519f297039b75918adbc895ab3db7a98524fe39698d2368",
+    "outputs.jsonl": "d35e6436b5e88b4f807daef9baa9622fcfc03b2d7d7e1c8572ec723fb4f3de97",
+    "preflight.json": "1df7024a019a7722b642a76c26d81d38be099a00ed023d7cd838f7afe396d83e",
+    "prose-grades.jsonl": "bee1fb926a675fd4fe1088e426ada690f995962824d7df9490f54295146b1405",
+    "provenance-audit.json": "6871707f073ce7627de749d335dda4d2c06294b870872db582ee5ccb997d0765",
+    "run.json": "9344670591efc02226d49d1f8ae1c98dd3437183b6a62e27568cde220ca3e05a",
+    "summary.json": "ecca9792b5114eecfe7a944b08b267d56aae0c1013b1ef5491ed4bf64fb58f62",
+    "transport-summary.json": "57a581a5664f28d437c93d83bbcd54efbc3daf01a454bcb4a0020a0c71848b82"
+  }
+}

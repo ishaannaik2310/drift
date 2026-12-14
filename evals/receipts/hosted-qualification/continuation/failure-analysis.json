@@ -1,0 +1,134 @@
+{
+  "combined_http_seconds": {
+    "n": 40,
+    "p50": 0.9977044999995996,
+    "p95": 1.6747677999992447
+  },
+  "combined_http_statuses": {
+    "200": 39,
+    "400": 1
+  },
+  "combined_outcomes": {
+    "prose_candidate": 32,
+    "verification_failed": 7,
+    "provider_failure": 1
+  },
+  "continuation_outcomes": {
+    "prose_candidate": 20,
+    "verification_failed": 5
+  },
+  "timezone_literal_failures": [
+    {
+      "condition": "fixed",
+      "case": "zone",
+      "typed_fields": {
+        "value_value": {
+          "model_value": "America/Chicago",
+          "parsed_frozen_literal": null
+        }
+      },
+      "finding": "The frozen typed field expects a Python string literal within a JSON string; the provider emitted only the bare value. Local comparison of quoted values verified the intended string type without modifying the scored receipt."
+    },
+    {
+      "condition": "fixed",
+      "case": "framework-template-time-zone",
+      "typed_fields": {
+        "value_framework": {
+          "model_value": "America/Chicago",
+          "parsed_frozen_literal": null
+        },
+        "value_template": {
+          "model_value": "UTC",
+          "parsed_frozen_literal": null
+        }
+      },
+      "finding": "The frozen typed field expects a Python string literal within a JSON string; the provider emitted only the bare value. Local comparison of quoted values verified the intended string type without modifying the scored receipt."
+    },
+    {
+      "condition": "bm25",
+      "case": "zone",
+      "typed_fields": {
+        "value_value": {
+          "model_value": "America/Chicago",
+          "parsed_frozen_literal": null
+        }
+      },
+      "finding": "The frozen typed field expects a Python string literal within a JSON string; the provider emitted only the bare value. Local comparison of quoted values verified the intended string type without modifying the scored receipt."
+    },
+    {
+      "condition": "bm25",
+      "case": "framework-template-time-zone",
+      "typed_fields": {
+        "value_framework": {
+          "model_value": "America/Chicago",
+          "parsed_frozen_literal": null
+        },
+        "value_template": {
+          "model_value": "UTC",
+          "parsed_frozen_literal": null
+        }
+      },
+      "finding": "The frozen typed field expects a Python string literal within a JSON string; the provider emitted only the bare value. Local comparison of quoted values verified the intended string type without modifying the scored receipt."
+    }
+  ],
+  "other_typed_failures": [
+    {
+      "condition": "bm25",
+      "case": "release-unchanged-storages",
+      "typed_fields": {
+        "value_from": {
+          "model_value": "{\\\"default\\\": {\\\"BACKEND\\\": \\\"django.core.files.storage.FileSystemStorage\\\"}, \\\"staticfiles\\\": {\\\"BACKEND\\\": \\\"django.contrib.staticfiles.storage.StaticFilesStorage\\\"}}",
+          "parsed_frozen_literal": null
+        },
+        "value_to": {
+          "model_value": "{\\\"default\\\": {\\\"BACKEND\\\": \\\"django.core.files.storage.FileSystemStorage\\\"}, \\\"staticfiles\\\": {\\\"BACKEND\\\": \\\"django.contrib.staticfiles.storage.StaticFilesStorage\\\"}}",
+          "parsed_frozen_literal": null
+        }
+      }
+    },
+    {
+      "condition": "bm25",
+      "case": "release-removal-storage",
+      "typed_fields": {
+        "value_from": {
+          "model_value": "django.core.files.storage.FileSystemStorage",
+          "parsed_frozen_literal": null
+        },
+        "event_release": {
+          "model_value": "5.1",
+          "parsed_frozen_literal": {
+            "type": "float",
+            "value": 5.1
+          }
+        }
+      }
+    },
+    {
+      "condition": "fixed",
+      "case": "release-removal-storage",
+      "typed_fields": {
+        "value_from": {
+          "model_value": "DEFAULT_FILE_STORAGE",
+          "parsed_frozen_literal": null
+        },
+        "event_release": {
+          "model_value": "5.1",
+          "parsed_frozen_literal": {
+            "type": "float",
+            "value": 5.1
+          }
+        }
+      }
+    }
+  ],
+  "two_sided_multi_passage": {
+    "fixed/framework-template-time-zone": "verification_failed",
+    "fixed/release-change-use-tz": "prose_candidate",
+    "fixed/release-unchanged-storages": "provider_failure",
+    "bm25/framework-template-time-zone": "verification_failed",
+    "bm25/release-change-use-tz": "prose_candidate",
+    "bm25/release-unchanged-storages": "verification_failed",
+    "bm25/release-removal-storage": "verification_failed",
+    "fixed/release-removal-storage": "verification_failed"
+  }
+}

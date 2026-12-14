@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-14",
+  "reviewer": "Developer, following independent review",
+  "scope": "Four USE_TZ factual labels only",
+  "proposal_sha256": "5b209bfae680728050fa0e803787750a9fbdf930bd3eda078807497525959648",
+  "status": "approved",
+  "spans": [
+    {
+      "release": "4.2.0",
+      "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+      "path": "docs/ref/settings.txt",
+      "line": 2984,
+      "byte_span": [
+        93984,
+        94002
+      ],
+      "text": "Default: ``False``",
+      "surface": "framework",
+      "value": false
+    },
+    {
+      "release": "4.2.0",
+      "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+      "path": "django/conf/global_settings.py",
+      "line": 44,
+      "byte_span": [
+        1398,
+        1412
+      ],
+      "text": "USE_TZ = False",
+      "surface": "framework",
+      "value": false
+    },
+    {
+      "release": "4.2.0",
+      "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+      "path": "django/conf/project_template/project_name/settings.py-tpl",
+      "line": 112,
+      "byte_span": [
+        3010,
+        3023
+      ],
+      "text": "USE_TZ = True",
+      "surface": "template",
+      "value": true
+    },
+    {
+      "release": "5.0.0",
+      "commit": "617bcf611f3daa796e4054ba041089ece30a32fc",
+      "path": "docs/ref/settings.txt",
+      "line": 2920,
+      "byte_span": [
+        91855,
+        91872
+      ],
+      "text": "Default: ``True``",
+      "surface": "framework",
+      "value": true
+    },
+    {
+      "release": "5.0.0",
+      "commit": "617bcf611f3daa796e4054ba041089ece30a32fc",
+      "path": "django/conf/global_settings.py",
+      "line": 44,
+      "byte_span": [
+        1398,
+        1411
+      ],
+      "text": "USE_TZ = True",
+      "surface": "framework",
+      "value": true
+    },
+    {
+      "release": "5.0.0",
+      "commit": "617bcf611f3daa796e4054ba041089ece30a32fc",
+      "path": "django/conf/project_template/project_name/settings.py-tpl",
+      "line": 112,
+      "byte_span": [
+        3010,
+        3023
+      ],
+      "text": "USE_TZ = True",
+      "surface": "template",
+      "value": true
+    }
+  ]
+}

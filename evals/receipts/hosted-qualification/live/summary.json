@@ -1,0 +1,319 @@
+{
+  "groups": {
+    "fixed/seed": {
+      "opportunities": 17,
+      "preflight": {
+        "eligible": 12,
+        "local_only_question": 4,
+        "unresolved_release": 1
+      },
+      "outcomes": {
+        "prose_candidate": 11,
+        "verification_failed": 1,
+        "excluded": 4,
+        "unknown_version": 1
+      },
+      "attempts": 12,
+      "deterministic_rejections": {
+        "typed_fact_mismatch": 1
+      },
+      "call_seconds": {
+        "n": 12,
+        "p50": 0.9342589000007138,
+        "p95": 1.3065644000016619
+      },
+      "transport_outcomes": {},
+      "unreviewed_candidates_beyond_g3": [],
+      "usage_samples": 12,
+      "usage_totals": {
+        "prompt_tokens": 5974,
+        "completion_tokens": 1893,
+        "total_tokens": 7867
+      },
+      "historical_current_matrix": {
+        "G3_covered": 12,
+        "Qwen_G1_proposals": 14
+      },
+      "provisional_semantic_metrics": {
+        "cases": 17,
+        "answerable": 12,
+        "unanswerable": 4,
+        "version_sensitive": 8,
+        "covered": 11,
+        "unknown_routes": 1,
+        "correct_abstentions": 0,
+        "false_abstentions": 0,
+        "candidate_on_unanswerable": 0,
+        "failed_verification": 1,
+        "operational_failures": 0,
+        "timeouts": 0,
+        "model_attempts": 12,
+        "raw_claims": 13,
+        "raw_supported": 13,
+        "proposed_citations": 13,
+        "valid_citations": 13,
+        "candidate_claims": 12,
+        "correct_material": 12,
+        "supported": 12,
+        "fully_correct": 11,
+        "wrong_version": 0,
+        "contradictions": 0,
+        "unsupported_material": 0,
+        "calls": 12,
+        "p50_seconds": 0.9342589000007138,
+        "p95_seconds": 1.3065644000016619,
+        "output_tokens": 0,
+        "decode_seconds": 0.0,
+        "tokens_per_second": null,
+        "method_time_seconds": {
+          "n": 17,
+          "p50": 1.0234496999983094,
+          "p95": 59.141139600000315
+        },
+        "result_statuses": {
+          "prose_candidate": 11,
+          "verification_failed": 1,
+          "excluded": 4,
+          "unknown_version": 1
+        }
+      },
+      "paired_g3_full_matrix": {
+        "unchanged": 16,
+        "loss": 1
+      },
+      "paired_g3_outbound_eligible_subset": {
+        "unchanged": 11,
+        "loss": 1
+      }
+    },
+    "fixed/extension": {
+      "opportunities": 11,
+      "preflight": {
+        "eligible": 9,
+        "unresolved_release": 1,
+        "insufficient_comparison_evidence": 1
+      },
+      "outcomes": {
+        "verification_failed": 1,
+        "prose_candidate": 1,
+        "provider_failure": 7,
+        "unknown_version": 1,
+        "insufficient_evidence": 1
+      },
+      "attempts": 3,
+      "deterministic_rejections": {
+        "typed_fact_mismatch": 1
+      },
+      "call_seconds": {
+        "n": 3,
+        "p50": 1.3510382000022219,
+        "p95": 1.746129799998016
+      },
+      "transport_outcomes": {
+        "provider_rejected_schema_or_request": 1
+      },
+      "unreviewed_candidates_beyond_g3": [],
+      "usage_samples": 2,
+      "usage_totals": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 629,
+        "total_tokens": 1957
+      },
+      "historical_current_matrix": {
+        "G3_covered": 8,
+        "Qwen_G1_proposals": 7
+      },
+      "provisional_semantic_metrics": {
+        "cases": 11,
+        "answerable": 9,
+        "unanswerable": 1,
+        "version_sensitive": 5,
+        "covered": 1,
+        "unknown_routes": 1,
+        "correct_abstentions": 1,
+        "false_abstentions": 0,
+        "candidate_on_unanswerable": 0,
+        "failed_verification": 1,
+        "operational_failures": 0,
+        "timeouts": 0,
+        "model_attempts": 2,
+        "raw_claims": 4,
+        "raw_supported": 4,
+        "proposed_citations": 4,
+        "valid_citations": 4,
+        "candidate_claims": 2,
+        "correct_material": 2,
+        "supported": 2,
+        "fully_correct": 1,
+        "wrong_version": 0,
+        "contradictions": 0,
+        "unsupported_material": 0,
+        "calls": 3,
+        "p50_seconds": 1.3510382000022219,
+        "p95_seconds": 1.746129799998016,
+        "output_tokens": 0,
+        "decode_seconds": 0.0,
+        "tokens_per_second": null,
+        "method_time_seconds": {
+          "n": 11,
+          "p50": 0.0003958000015700236,
+          "p95": 59.28605940000125
+        },
+        "result_statuses": {
+          "verification_failed": 1,
+          "prose_candidate": 1,
+          "provider_failure": 7,
+          "unknown_version": 1,
+          "insufficient_evidence": 1
+        }
+      },
+      "paired_g3_full_matrix": {
+        "loss": 7,
+        "unchanged": 4
+      },
+      "paired_g3_outbound_eligible_subset": {
+        "loss": 7,
+        "unchanged": 2
+      }
+    },
+    "bm25/seed": {
+      "opportunities": 17,
+      "preflight": {
+        "eligible": 11,
+        "no_eligible_context": 1,
+        "local_only_question": 4,
+        "unresolved_release": 1
+      },
+      "outcomes": {
+        "provider_failure": 11,
+        "insufficient_evidence": 1,
+        "excluded": 4,
+        "unknown_version": 1
+      },
+      "attempts": 0,
+      "deterministic_rejections": {},
+      "call_seconds": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      },
+      "transport_outcomes": {},
+      "unreviewed_candidates_beyond_g3": [],
+      "usage_samples": 0,
+      "usage_totals": {},
+      "historical_current_matrix": {
+        "G3_covered": 11,
+        "Qwen_G1_proposals": 6
+      },
+      "provisional_semantic_metrics": {
+        "cases": 17,
+        "answerable": 12,
+        "unanswerable": 4,
+        "version_sensitive": 8,
+        "covered": 0,
+        "unknown_routes": 1,
+        "correct_abstentions": 0,
+        "false_abstentions": 1,
+        "candidate_on_unanswerable": 0,
+        "failed_verification": 0,
+        "operational_failures": 0,
+        "timeouts": 0,
+        "model_attempts": 0,
+        "unsupported_material": 0,
+        "calls": 0,
+        "p50_seconds": null,
+        "p95_seconds": null,
+        "output_tokens": 0,
+        "decode_seconds": 0.0,
+        "tokens_per_second": null,
+        "method_time_seconds": {
+          "n": 17,
+          "p50": 0.00011369999992894009,
+          "p95": 0.0004117999997106381
+        },
+        "result_statuses": {
+          "provider_failure": 11,
+          "insufficient_evidence": 1,
+          "excluded": 4,
+          "unknown_version": 1
+        }
+      },
+      "paired_g3_full_matrix": {
+        "loss": 11,
+        "unchanged": 6
+      },
+      "paired_g3_outbound_eligible_subset": {
+        "loss": 11
+      }
+    },
+    "bm25/extension": {
+      "opportunities": 11,
+      "preflight": {
+        "eligible": 8,
+        "unresolved_release": 1,
+        "insufficient_comparison_evidence": 1,
+        "no_eligible_context": 1
+      },
+      "outcomes": {
+        "provider_failure": 8,
+        "unknown_version": 1,
+        "insufficient_evidence": 2
+      },
+      "attempts": 0,
+      "deterministic_rejections": {},
+      "call_seconds": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      },
+      "transport_outcomes": {},
+      "unreviewed_candidates_beyond_g3": [],
+      "usage_samples": 0,
+      "usage_totals": {},
+      "historical_current_matrix": {
+        "G3_covered": 8,
+        "Qwen_G1_proposals": 6
+      },
+      "provisional_semantic_metrics": {
+        "cases": 11,
+        "answerable": 9,
+        "unanswerable": 1,
+        "version_sensitive": 5,
+        "covered": 0,
+        "unknown_routes": 1,
+        "correct_abstentions": 1,
+        "false_abstentions": 1,
+        "candidate_on_unanswerable": 0,
+        "failed_verification": 0,
+        "operational_failures": 0,
+        "timeouts": 0,
+        "model_attempts": 0,
+        "unsupported_material": 0,
+        "calls": 0,
+        "p50_seconds": null,
+        "p95_seconds": null,
+        "output_tokens": 0,
+        "decode_seconds": 0.0,
+        "tokens_per_second": null,
+        "method_time_seconds": {
+          "n": 11,
+          "p50": 0.0001315000008617062,
+          "p95": 0.0010955999969155528
+        },
+        "result_statuses": {
+          "provider_failure": 8,
+          "unknown_version": 1,
+          "insufficient_evidence": 2
+        }
+      },
+      "paired_g3_full_matrix": {
+        "loss": 8,
+        "unchanged": 3
+      },
+      "paired_g3_outbound_eligible_subset": {
+        "loss": 8
+      }
+    }
+  },
+  "semantic_grade_status": "provisional"
+}

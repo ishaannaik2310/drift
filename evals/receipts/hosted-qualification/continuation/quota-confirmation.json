@@ -1,0 +1,17 @@
+{
+  "confirmation": "Operator reconfirmed same Groq organization/project key scope, Free plan and paid billing disabled",
+  "plan": "Free",
+  "paid_billing_enabled": false,
+  "effective_model": "openai/gpt-oss-120b",
+  "quotas": {
+    "requests_per_minute": 10,
+    "requests_per_day": 100,
+    "tokens_per_minute": 8000,
+    "tokens_per_day": 200000
+  },
+  "split_token_limits": false,
+  "ledger_at_start": 16,
+  "max_continuation_attempts": 25,
+  "run_type": "previously undispatched frozen pairs only, one request per pair",
+  "recorded_at": "2026-12-14T20:13:54.029998+05:30"
+}

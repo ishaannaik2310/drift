@@ -1,0 +1,13 @@
+{
+  "counter": "\\Memory\\Pages Input/sec (raw cumulative FirstValue)",
+  "first_sample": {
+    "t": 54637.031,
+    "host_pages_in": 16332424
+  },
+  "last_sample": {
+    "t": 54769.531,
+    "host_pages_in": 16334098
+  },
+  "samples": 514,
+  "delta_pages": 1674
+}

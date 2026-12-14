@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "project": "django",
+  "repository": "https://github.com/django/django",
+  "license": "BSD-3-Clause",
+  "retrieved_utc": "2026-12-13",
+  "pins": {
+    "4.2.0": "879e5d587b84e6fc961829611999431778eb9f6a",
+    "5.0.0": "617bcf611f3daa796e4054ba041089ece30a32fc",
+    "5.2.0": "9e7cc2b628fe8fd3895986af9b7fc9525034c1b0"
+  },
+  "files": [
+    {
+      "release": "4.2.0",
+      "path": "LICENSE",
+      "blob": "5f4f225dd282aa7e4361ec3c2750bbbaaed8ab1f",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "release": "4.2.0",
+      "path": "django/conf/global_settings.py",
+      "blob": "c25502629a481b077199c83360fa1cb49e1e37f0",
+      "sha256": "91488a4ed43d5955e2b62e74d0828124964490200a91a41e2e259ba29a9c381e"
+    },
+    {
+      "release": "4.2.0",
+      "path": "django/conf/project_template/project_name/settings.py-tpl",
+      "blob": "3b6caab3338e435cf1ced05265893c51393ac23d",
+      "sha256": "26c9083c81163d25f6a7bfeb96c3ebeb42438e6142d1b54478c0a19aafbed0e6"
+    },
+    {
+      "release": "4.2.0",
+      "path": "docs/ref/files/storage.txt",
+      "blob": "47a578857430cc41b3c5dde36d5558e097ce3c72",
+      "sha256": "7aed1de4c4fa8e2e8d141daa650257300d421d89a55758ca696715cc99576868"
+    },
+    {
+      "release": "4.2.0",
+      "path": "docs/ref/settings.txt",
+      "blob": "e822cadd4299a8871a70920dd6b9b04ca445370a",
+      "sha256": "016de84b3dd1c954052fb90c75a7c3786bd13c22e1c057a769481c9f188ca663"
+    },
+    {
+      "release": "5.0.0",
+      "path": "LICENSE",
+      "blob": "5f4f225dd282aa7e4361ec3c2750bbbaaed8ab1f",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "release": "5.0.0",
+      "path": "django/conf/global_settings.py",
+      "blob": "18253b03e44f53299f8eb8c8243dc7e439cd3888",
+      "sha256": "ea006152141f1bf95f378f714b418b7e24a17a11d98c1388120e729e4a43407f"
+    },
+    {
+      "release": "5.0.0",
+      "path": "django/conf/project_template/project_name/settings.py-tpl",
+      "blob": "3b6caab3338e435cf1ced05265893c51393ac23d",
+      "sha256": "26c9083c81163d25f6a7bfeb96c3ebeb42438e6142d1b54478c0a19aafbed0e6"
+    },
+    {
+      "release": "5.0.0",
+      "path": "docs/ref/files/storage.txt",
+      "blob": "47a578857430cc41b3c5dde36d5558e097ce3c72",
+      "sha256": "7aed1de4c4fa8e2e8d141daa650257300d421d89a55758ca696715cc99576868"
+    },
+    {
+      "release": "5.0.0",
+      "path": "docs/ref/settings.txt",
+      "blob": "28d72e356e4edc7782ebf1b8df0eca0e917e766a",
+      "sha256": "3ff6905647df48f904bc6f807fd9023758242c98fcf99e009cca47eca7c3e65e"
+    },
+    {
+      "release": "5.0.0",
+      "path": "docs/releases/5.0.txt",
+      "blob": "4c86337b7456e302a5bf67c99c97f202b3b410bb",
+      "sha256": "997ae9099dd37019fb39647ff2df5ae954119ad5fad4bd310bcbabdb8aaf2e94"
+    },
+    {
+      "release": "5.2.0",
+      "path": "LICENSE",
+      "blob": "5f4f225dd282aa7e4361ec3c2750bbbaaed8ab1f",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "release": "5.2.0",
+      "path": "django/conf/global_settings.py",
+      "blob": "f4535acb09c9fb67dfd46276adebb7dc47790ee6",
+      "sha256": "955501a117323a8fd0be4eb6cd7a6744ed92a5fa3444b6ac920099bcf17362fc"
+    },
+    {
+      "release": "5.2.0",
+      "path": "django/conf/project_template/project_name/settings.py-tpl",
+      "blob": "5631ec9a3162ba9afb219d83d2074087f3e82020",
+      "sha256": "58bf78f4b40f64ccaf7adf56e46d722fd3cc7033d9e915aa6c27236def59a335"
+    },
+    {
+      "release": "5.2.0",
+      "path": "docs/ref/files/storage.txt",
+      "blob": "52c8f90427d54e683f04ef3b74db227cf09f6d8d",
+      "sha256": "067f291ff629f3b00ac81f26cab1f47bb08b28718799f8d674c19da20c119d4e"
+    },
+    {
+      "release": "5.2.0",
+      "path": "docs/ref/settings.txt",
+      "blob": "695e39c8342703dcec8f552b0e3fd3b8cd929075",
+      "sha256": "b7d84655397ad3af54387a93d134d24986478fdcbc1639bd0ae7d228eaadaca1"
+    },
+    {
+      "release": "5.2.0",
+      "path": "docs/releases/5.1.txt",
+      "blob": "a57bf60cbd1be2c75b95353afa066c36b9e6e14f",
+      "sha256": "9a5b5dd095b041be91805057afee5ce1136bf7af4a12de233195e1f80f629bef"
+    },
+    {
+      "release": "5.2.0",
+      "path": "docs/releases/5.2.txt",
+      "blob": "32a0b35951408ecf17cad55bbbd9d46c0e41830b",
+      "sha256": "ceee3d1d543e8e54b0ce78cda5c7d06a15020fae509e466ee9caa88b4b7773ad"
+    }
+  ],
+  "expanded_utc": "2026-12-14"
+}

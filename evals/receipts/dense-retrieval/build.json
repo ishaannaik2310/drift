@@ -1,0 +1,86 @@
+{
+  "status": "embeddings_built",
+  "elapsed_us": 328964615,
+  "partitions": [
+    {
+      "release": "4.2.0",
+      "profile": "public",
+      "rows": 329,
+      "bytes": 536576,
+      "matrix_bytes": 505344,
+      "max_tokens_seen": 315,
+      "input_tokens": 11024,
+      "discarded_tokens": 0,
+      "truncated": [],
+      "build_us": 39498640
+    },
+    {
+      "release": "5.0.0",
+      "profile": "public",
+      "rows": 331,
+      "bytes": 540672,
+      "matrix_bytes": 508416,
+      "max_tokens_seen": 315,
+      "input_tokens": 11274,
+      "discarded_tokens": 0,
+      "truncated": [],
+      "build_us": 60774609
+    },
+    {
+      "release": "5.2.0",
+      "profile": "public",
+      "rows": 330,
+      "bytes": 536576,
+      "matrix_bytes": 506880,
+      "max_tokens_seen": 315,
+      "input_tokens": 11294,
+      "discarded_tokens": 0,
+      "truncated": [],
+      "build_us": 61470361
+    },
+    {
+      "release": "4.2.0",
+      "profile": "internal",
+      "rows": 329,
+      "bytes": 536576,
+      "matrix_bytes": 505344,
+      "max_tokens_seen": 315,
+      "input_tokens": 11024,
+      "discarded_tokens": 0,
+      "truncated": [],
+      "build_us": 47345386
+    },
+    {
+      "release": "5.0.0",
+      "profile": "internal",
+      "rows": 331,
+      "bytes": 540672,
+      "matrix_bytes": 508416,
+      "max_tokens_seen": 315,
+      "input_tokens": 11274,
+      "discarded_tokens": 0,
+      "truncated": [],
+      "build_us": 57220575
+    },
+    {
+      "release": "5.2.0",
+      "profile": "internal",
+      "rows": 330,
+      "bytes": 536576,
+      "matrix_bytes": 506880,
+      "max_tokens_seen": 315,
+      "input_tokens": 11294,
+      "discarded_tokens": 0,
+      "truncated": [],
+      "build_us": 60570244
+    }
+  ],
+  "memory": {
+    "samples": 1524,
+    "available_start": 5082259456,
+    "available_min": 3267772416,
+    "peak_ws": 627994624,
+    "private": 1260363776,
+    "peak_commit": 1260371968
+  }
+}

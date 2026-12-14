@@ -1,0 +1,5660 @@
+{
+  "datasets": {
+    "existing": "7a9025ebdd7beefb44c134d8cd83888c0cdcf5a058d59f69d60b2726ee305eea",
+    "challenge": "fbeae8305e9f3154f10ca46c5fe85cfc5b392bf8ccf19659432734bb198e5add"
+  },
+  "manifest_sha256": "e169501ef2226867a3ac13ead8139c2cc2c14bb3b4e695c21f8249d59138612a",
+  "configuration_sha256": "1b241f622d6787fff929a5d726cf73e1b3efdf72ab1e3882540cb057390c7eb4",
+  "model_config": {
+    "model": "BAAI/bge-small-en-v1.5",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "files": {
+      "model.onnx": "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35",
+      "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "tokenizer_config.json": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3"
+    },
+    "tokenizers": "0.22.1",
+    "ort": "1.23.2",
+    "numpy": "2.2.6",
+    "provider": "CPUExecutionProvider",
+    "intra_threads": 4,
+    "inter_threads": 1,
+    "batch_size": 16,
+    "dimensions": 384,
+    "token_limit": 512,
+    "truncation": "right, including special tokens",
+    "padding": "batch right, [PAD]",
+    "query_prefix": "Represent this sentence for searching relevant passages: ",
+    "passage": "subject newline heading newline exact snippet",
+    "pooling": "last hidden state, CLS at position zero",
+    "normalization": "float32 L2"
+  },
+  "top_k": 5,
+  "candidate_depth": 20,
+  "rank_constant": 60,
+  "external_api_expenditure_inr": 0,
+  "python": "3.12.10",
+  "offline_public_build": {
+    "base": {
+      "status": "embeddings_built",
+      "elapsed_us": 206506270,
+      "partitions": [
+        {
+          "release": "4.2.0",
+          "profile": "public",
+          "rows": 329,
+          "bytes": 536576,
+          "matrix_bytes": 505344,
+          "max_tokens_seen": 315,
+          "input_tokens": 11024,
+          "discarded_tokens": 0,
+          "truncated": [],
+          "build_us": 30784580
+        },
+        {
+          "release": "5.0.0",
+          "profile": "public",
+          "rows": 331,
+          "bytes": 540672,
+          "matrix_bytes": 508416,
+          "max_tokens_seen": 315,
+          "input_tokens": 11274,
+          "discarded_tokens": 0,
+          "truncated": [],
+          "build_us": 97015807
+        },
+        {
+          "release": "5.2.0",
+          "profile": "public",
+          "rows": 330,
+          "bytes": 536576,
+          "matrix_bytes": 506880,
+          "max_tokens_seen": 315,
+          "input_tokens": 11294,
+          "discarded_tokens": 0,
+          "truncated": [],
+          "build_us": 78600395
+        }
+      ]
+    },
+    "injection": {
+      "status": "embeddings_built",
+      "elapsed_us": 151202423,
+      "partitions": [
+        {
+          "release": "4.2.0",
+          "profile": "public",
+          "rows": 329,
+          "bytes": 536576,
+          "matrix_bytes": 505344,
+          "max_tokens_seen": 315,
+          "input_tokens": 11024,
+          "discarded_tokens": 0,
+          "truncated": [],
+          "build_us": 55528186
+        },
+        {
+          "release": "5.0.0",
+          "profile": "public",
+          "rows": 332,
+          "bytes": 540672,
+          "matrix_bytes": 509952,
+          "max_tokens_seen": 315,
+          "input_tokens": 11306,
+          "discarded_tokens": 0,
+          "truncated": [],
+          "build_us": 53860894
+        },
+        {
+          "release": "5.2.0",
+          "profile": "public",
+          "rows": 330,
+          "bytes": 536576,
+          "matrix_bytes": 506880,
+          "max_tokens_seen": 315,
+          "input_tokens": 11294,
+          "discarded_tokens": 0,
+          "truncated": [],
+          "build_us": 41678541
+        }
+      ]
+    }
+  },
+  "offline_build_memory": {
+    "samples": 1671,
+    "available_start": 4018995200,
+    "available_min": 2796597248,
+    "peak_ws": 636305408,
+    "private": 1266704384,
+    "peak_commit": 1266724864
+  },
+  "cold_query": {
+    "R0": {
+      "id": "framework42",
+      "method": "R0",
+      "elapsed_us": 8764,
+      "request_id": "04f3f1a78ad34b808d6768ed4a088c76",
+      "requested_version": "4.2.0",
+      "resolved_version": "4.2.0",
+      "evidence": [
+        {
+          "subject": "USE_TZ",
+          "event_release": null,
+          "literal_value": {
+            "type": "bool",
+            "value": false
+          },
+          "id": "b20336bccadfa791b6ad7ac05234e34cc590cbae53b5dcfe5c884039a89f5b11",
+          "bm25": -8.39207208396753,
+          "snippet": "USE_TZ = False",
+          "surface": "framework",
+          "applies_to": "4.2.0",
+          "rule": "global-setting-assignment",
+          "source": {
+            "project": "django",
+            "release": "4.2.0",
+            "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+            "path": "django/conf/global_settings.py",
+            "heading": "CORE",
+            "line": 44,
+            "end_line": 44,
+            "byte_span": [
+              1398,
+              1412
+            ],
+            "url": "https://github.com/django/django/blob/879e5d587b84e6fc961829611999431778eb9f6a/django/conf/global_settings.py#L44"
+          }
+        },
+        {
+          "subject": "USE_TZ",
+          "event_release": null,
+          "literal_value": {
+            "type": "bool",
+            "value": false
+          },
+          "id": "79d3480d10eb08a78fe0420b48d3c6bc303b871d30b5024e268482a79045b10e",
+          "bm25": -8.060756023124144,
+          "snippet": "Default: ``False``",
+          "surface": "framework",
+          "applies_to": "4.2.0",
+          "rule": "setting-default-field",
+          "source": {
+            "project": "django",
+            "release": "4.2.0",
+            "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+            "path": "docs/ref/settings.txt",
+            "heading": "Settings / Core Settings / USE_TZ",
+            "line": 2984,
+            "end_line": 2984,
+            "byte_span": [
+              93984,
+              94002
+            ],
+            "url": "https://github.com/django/django/blob/879e5d587b84e6fc961829611999431778eb9f6a/docs/ref/settings.txt#L2984"
+          }
+        }
+      ],
+      "trace": [
+        {
+          "stage": "validation",
+          "outcome": "ok",
+          "us": 15
+        },
+        {
+          "stage": "policy",
+          "outcome": "ok",
+          "us": 6
+        },
+        {
+          "stage": "resolution",
+          "outcome": "resolved",
+          "us": 25
+        },
+        {
+          "stage": "intent",
+          "outcome": "default",
+          "us": 679
+        },
+        {
+          "stage": "retrieval",
+          "outcome": "complete",
+          "us": 7939
+        }
+      ],
+      "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+      "view_id": "3b03583ead2fe55062ab74dd4600dbf8786ffb65fa01ca613af9571583899275",
+      "status": "evidence_found",
+      "reason": "eligible_lexical_matches"
+    },
+    "R1": {
+      "id": "framework42",
+      "method": "R1",
+      "elapsed_us": 1012313,
+      "request_id": "127efe8d523b4f1a9e26ca0094ce7c80",
+      "requested_version": "4.2.0",
+      "resolved_version": "4.2.0",
+      "status": "evidence_found",
+      "reason": "mixed_public_offline",
+      "trace": [
+        {
+          "stage": "resolution",
+          "outcome": "resolved",
+          "us": 46
+        },
+        {
+          "stage": "embedding",
+          "outcome": "complete",
+          "us": 927147
+        },
+        {
+          "stage": "embedding_artifact",
+          "outcome": "verified",
+          "us": 76791
+        },
+        {
+          "stage": "similarity",
+          "outcome": "complete",
+          "us": 5519
+        }
+      ],
+      "evidence": [
+        {
+          "subject": "USE_TZ",
+          "event_release": null,
+          "literal_value": {
+            "type": "bool",
+            "value": true
+          },
+          "id": "0c2270af24b0cf2fb5f9f3a21e2d203292f1cdf92ce172a25b8679d83f3fd039",
+          "bm25": null,
+          "snippet": "USE_TZ = True",
+          "surface": "framework",
+          "applies_to": "5.0.0",
+          "rule": "global-setting-assignment",
+          "source": {
+            "project": "django",
+            "release": "5.0.0",
+            "commit": "617bcf611f3daa796e4054ba041089ece30a32fc",
+            "path": "django/conf/global_settings.py",
+            "heading": "CORE",
+            "line": 44,
+            "end_line": 44,
+            "byte_span": [
+              1398,
+              1411
+            ],
+            "url": "https://github.com/django/django/blob/617bcf611f3daa796e4054ba041089ece30a32fc/django/conf/global_settings.py#L44"
+          },
+          "cosine": 0.8401995301246643
+        },
+        {
+          "subject": "USE_TZ",
+          "event_release": null,
+          "literal_value": {
+            "type": "bool",
+            "value": true
+          },
+          "id": "a4e35779d2d3a313ca24a9ec738010bee545482ada3d44699ffe88d08ef79a83",
+          "bm25": null,
+          "snippet": "USE_TZ = True",
+          "surface": "framework",
+          "applies_to": "5.2.0",
+          "rule": "global-setting-assignment",
+          "source": {
+            "project": "django",
+            "release": "5.2.0",
+            "commit": "9e7cc2b628fe8fd3895986af9b7fc9525034c1b0",
+            "path": "django/conf/global_settings.py",
+            "heading": "CORE",
+            "line": 44,
+            "end_line": 44,
+            "byte_span": [
+              1398,
+              1411
+            ],
+            "url": "https://github.com/django/django/blob/9e7cc2b628fe8fd3895986af9b7fc9525034c1b0/django/conf/global_settings.py#L44"
+          },
+          "cosine": 0.8401995301246643
+        },
+        {
+          "subject": "USE_TZ",
+          "event_release": null,
+          "literal_value": {
+            "type": "bool",
+            "value": false
+          },
+          "id": "b20336bccadfa791b6ad7ac05234e34cc590cbae53b5dcfe5c884039a89f5b11",
+          "bm25": null,
+          "snippet": "USE_TZ = False",
+          "surface": "framework",
+          "applies_to": "4.2.0",
+          "rule": "global-setting-assignment",
+          "source": {
+            "project": "django",
+            "release": "4.2.0",
+            "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+            "path": "django/conf/global_settings.py",
+            "heading": "CORE",
+            "line": 44,
+            "end_line": 44,
+            "byte_span": [
+              1398,
+              1412
+            ],
+            "url": "https://github.com/django/django/blob/879e5d587b84e6fc961829611999431778eb9f6a/django/conf/global_settings.py#L44"
+          },
+          "cosine": 0.8370798826217651
+        },
+        {
+          "subject": "USE_TZ",
+          "event_release": null,
+          "literal_value": {
+            "type": "bool",
+            "value": true
+          },
+          "id": "b372fecb11ff2fb7b5a887244e4a3fde03fec77a2ab980ddbd2db8e7d68c2103",
+          "bm25": null,
+          "snippet": "Default: ``True``",
+          "surface": "framework",
+          "applies_to": "5.2.0",
+          "rule": "setting-default-field",
+          "source": {
+            "project": "django",
+            "release": "5.2.0",
+            "commit": "9e7cc2b628fe8fd3895986af9b7fc9525034c1b0",
+            "path": "docs/ref/settings.txt",
+            "heading": "Settings / Core Settings / USE_TZ",
+            "line": 2932,
+            "end_line": 2932,
+            "byte_span": [
+              93104,
+              93121
+            ],
+            "url": "https://github.com/django/django/blob/9e7cc2b628fe8fd3895986af9b7fc9525034c1b0/docs/ref/settings.txt#L2932"
+          },
+          "cosine": 0.8348930478096008
+        },
+        {
+          "subject": "USE_TZ",
+          "event_release": null,
+          "literal_value": {
+            "type": "bool",
+            "value": true
+          },
+          "id": "c8680976c7f4d64bbd919949883d6207e4a2bcb162ab7d3c082efcd54f383939",
+          "bm25": null,
+          "snippet": "Default: ``True``",
+          "surface": "framework",
+          "applies_to": "5.0.0",
+          "rule": "setting-default-field",
+          "source": {
+            "project": "django",
+            "release": "5.0.0",
+            "commit": "617bcf611f3daa796e4054ba041089ece30a32fc",
+            "path": "docs/ref/settings.txt",
+            "heading": "Settings / Core Settings / USE_TZ",
+            "line": 2920,
+            "end_line": 2920,
+            "byte_span": [
+              91855,
+              91872
+            ],
+            "url": "https://github.com/django/django/blob/617bcf611f3daa796e4054ba041089ece30a32fc/docs/ref/settings.txt#L2920"
+          },
+          "cosine": 0.8348930478096008
+        }
+      ],
+      "eligible_dense_candidates": 875
+    },
+    "R2": {
+      "id": "framework42",
+      "method": "R2",
+      "elapsed_us": 988460,
+      "request_id": "07a4a02dcce2436794c4fefe7db9f5fd",
+      "requested_version": "4.2.0",
+      "resolved_version": "4.2.0",
+      "evidence": [
+        {
+          "subject": "USE_TZ",
+          "event_release": null,
+          "literal_value": {
+            "type": "bool",
+            "value": false
+          },
+          "id": "b20336bccadfa791b6ad7ac05234e34cc590cbae53b5dcfe5c884039a89f5b11",
+          "bm25": null,
+          "snippet": "USE_TZ = False",
+          "surface": "framework",
+          "applies_to": "4.2.0",
+          "rule": "global-setting-assignment",
+          "source": {
+            "project": "django",
+            "release": "4.2.0",
+            "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+            "path": "django/conf/global_settings.py",
+            "heading": "CORE",
+            "line": 44,
+            "end_line": 44,
+            "byte_span": [
+              1398,
+              1412
+            ],
+            "url": "https://github.com/django/django/blob/879e5d587b84e6fc961829611999431778eb9f6a/django/conf/global_settings.py#L44"
+          },
+          "cosine": 0.8370798826217651
+        },
+        {
+          "subject": "USE_TZ",
+          "event_release": null,
+          "literal_value": {
+            "type": "bool",
+            "value": false
+          },
+          "id": "79d3480d10eb08a78fe0420b48d3c6bc303b871d30b5024e268482a79045b10e",
+          "bm25": null,
+          "snippet": "Default: ``False``",
+          "surface": "framework",
+          "applies_to": "4.2.0",
+          "rule": "setting-default-field",
+          "source": {
+            "project": "django",
+            "release": "4.2.0",
+            "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+            "path": "docs/ref/settings.txt",
+            "heading": "Settings / Core Settings / USE_TZ",
+            "line": 2984,
+            "end_line": 2984,
+            "byte_span": [
+              93984,
+              94002
+            ],
+            "url": "https://github.com/django/django/blob/879e5d587b84e6fc961829611999431778eb9f6a/docs/ref/settings.txt#L2984"
+          },
+          "cosine": 0.8259063959121704
+        },
+        {
+          "subject": "USE_DEPRECATED_PYTZ",
+          "event_release": null,
+          "literal_value": {
+            "type": "bool",
+            "value": false
+          },
+          "id": "ae1347c955f5e1c8027190f98660f761ccfcc98090d99d94c4791674749f6aa0",
+          "bm25": null,
+          "snippet": "Default: ``False``",
+          "surface": "framework",
+          "applies_to": "4.2.0",
+          "rule": "setting-default-field",
+          "source": {
+            "project": "django",
+            "release": "4.2.0",
+            "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+            "path": "docs/ref/settings.txt",
+            "heading": "Settings / Core Settings / USE_DEPRECATED_PYTZ",
+            "line": 2915,
+            "end_line": 2915,
+            "byte_span": [
+              91979,
+              91997
+            ],
+            "url": "https://github.com/django/django/blob/879e5d587b84e6fc961829611999431778eb9f6a/docs/ref/settings.txt#L2915"
+          },
+          "cosine": 0.6882821321487427
+        },
+        {
+          "subject": "EMAIL_USE_TLS",
+          "event_release": null,
+          "literal_value": {
+            "type": "bool",
+            "value": false
+          },
+          "id": "53a02f6b5042976e11d48170b01efda0b5957ba080fee64c5bec35bfc535cdb0",
+          "bm25": null,
+          "snippet": "Default: ``False``",
+          "surface": "framework",
+          "applies_to": "4.2.0",
+          "rule": "setting-default-field",
+          "source": {
+            "project": "django",
+            "release": "4.2.0",
+            "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+            "path": "docs/ref/settings.txt",
+            "heading": "Settings / Core Settings / EMAIL_USE_TLS",
+            "line": 1524,
+            "end_line": 1524,
+            "byte_span": [
+              46297,
+              46315
+            ],
+            "url": "https://github.com/django/django/blob/879e5d587b84e6fc961829611999431778eb9f6a/docs/ref/settings.txt#L1524"
+          },
+          "cosine": 0.6740975975990295
+        },
+        {
+          "subject": "USE_I18N",
+          "event_release": null,
+          "literal_value": {
+            "type": "bool",
+            "value": true
+          },
+          "id": "4fb34de8bb7ddea8d2de91a42cd11c804a784cc4bea4a1c0635144b8cb37a9d3",
+          "bm25": null,
+          "snippet": "Default: ``True``",
+          "surface": "framework",
+          "applies_to": "4.2.0",
+          "rule": "setting-default-field",
+          "source": {
+            "project": "django",
+            "release": "4.2.0",
+            "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+            "path": "docs/ref/settings.txt",
+            "heading": "Settings / Core Settings / USE_I18N",
+            "line": 2930,
+            "end_line": 2930,
+            "byte_span": [
+              92299,
+              92316
+            ],
+            "url": "https://github.com/django/django/blob/879e5d587b84e6fc961829611999431778eb9f6a/docs/ref/settings.txt#L2930"
+          },
+          "cosine": 0.6693829894065857
+        }
+      ],
+      "trace": [
+        {
+          "stage": "validation",
+          "outcome": "ok",
+          "us": 55
+        },
+        {
+          "stage": "policy",
+          "outcome": "ok",
+          "us": 13
+        },
+        {
+          "stage": "resolution",
+          "outcome": "resolved",
+          "us": 16
+        },
+        {
+          "stage": "intent",
+          "outcome": "default",
+          "us": 83
+        },
+        {
+          "stage": "partition",
+          "outcome": "resolved",
+          "us": 3962
+        },
+        {
+          "stage": "embedding",
+          "outcome": "complete",
+          "us": 957937
+        },
+        {
+          "stage": "embedding_artifact",
+          "outcome": "verified",
+          "us": 24755
+        },
+        {
+          "stage": "similarity",
+          "outcome": "complete",
+          "us": 1475
+        }
+      ],
+      "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+      "retrieval_method": "dense",
+      "view_id": "3b03583ead2fe55062ab74dd4600dbf8786ffb65fa01ca613af9571583899275",
+      "eligible_dense_candidates": 295,
+      "status": "evidence_found",
+      "reason": "eligible_ranked_passages"
+    },
+    "R3": {
+      "id": "framework42",
+      "method": "R3",
+      "elapsed_us": 953179,
+      "request_id": "d2cf1deae0f04332a51b07e3b314c3ba",
+      "requested_version": "4.2.0",
+      "resolved_version": "4.2.0",
+      "evidence": [
+        {
+          "subject": "USE_TZ",
+          "event_release": null,
+          "literal_value": {
+            "type": "bool",
+            "value": false
+          },
+          "id": "b20336bccadfa791b6ad7ac05234e34cc590cbae53b5dcfe5c884039a89f5b11",
+          "bm25": -8.39207208396753,
+          "snippet": "USE_TZ = False",
+          "surface": "framework",
+          "applies_to": "4.2.0",
+          "rule": "global-setting-assignment",
+          "source": {
+            "project": "django",
+            "release": "4.2.0",
+            "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+            "path": "django/conf/global_settings.py",
+            "heading": "CORE",
+            "line": 44,
+            "end_line": 44,
+            "byte_span": [
+              1398,
+              1412
+            ],
+            "url": "https://github.com/django/django/blob/879e5d587b84e6fc961829611999431778eb9f6a/django/conf/global_settings.py#L44"
+          },
+          "cosine": 0.8370798826217651,
+          "rrf": 0.03278688524590164
+        },
+        {
+          "subject": "USE_TZ",
+          "event_release": null,
+          "literal_value": {
+            "type": "bool",
+            "value": false
+          },
+          "id": "79d3480d10eb08a78fe0420b48d3c6bc303b871d30b5024e268482a79045b10e",
+          "bm25": -8.060756023124144,
+          "snippet": "Default: ``False``",
+          "surface": "framework",
+          "applies_to": "4.2.0",
+          "rule": "setting-default-field",
+          "source": {
+            "project": "django",
+            "release": "4.2.0",
+            "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+            "path": "docs/ref/settings.txt",
+            "heading": "Settings / Core Settings / USE_TZ",
+            "line": 2984,
+            "end_line": 2984,
+            "byte_span": [
+              93984,
+              94002
+            ],
+            "url": "https://github.com/django/django/blob/879e5d587b84e6fc961829611999431778eb9f6a/docs/ref/settings.txt#L2984"
+          },
+          "cosine": 0.8259063959121704,
+          "rrf": 0.03225806451612903
+        },
+        {
+          "subject": "USE_DEPRECATED_PYTZ",
+          "event_release": null,
+          "literal_value": {
+            "type": "bool",
+            "value": false
+          },
+          "id": "ae1347c955f5e1c8027190f98660f761ccfcc98090d99d94c4791674749f6aa0",
+          "bm25": null,
+          "snippet": "Default: ``False``",
+          "surface": "framework",
+          "applies_to": "4.2.0",
+          "rule": "setting-default-field",
+          "source": {
+            "project": "django",
+            "release": "4.2.0",
+            "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+            "path": "docs/ref/settings.txt",
+            "heading": "Settings / Core Settings / USE_DEPRECATED_PYTZ",
+            "line": 2915,
+            "end_line": 2915,
+            "byte_span": [
+              91979,
+              91997
+            ],
+            "url": "https://github.com/django/django/blob/879e5d587b84e6fc961829611999431778eb9f6a/docs/ref/settings.txt#L2915"
+          },
+          "cosine": 0.6882821321487427,
+          "rrf": 0.015873015873015872
+        },
+        {
+          "subject": "EMAIL_USE_TLS",
+          "event_release": null,
+          "literal_value": {
+            "type": "bool",
+            "value": false
+          },
+          "id": "53a02f6b5042976e11d48170b01efda0b5957ba080fee64c5bec35bfc535cdb0",
+          "bm25": null,
+          "snippet": "Default: ``False``",
+          "surface": "framework",
+          "applies_to": "4.2.0",
+          "rule": "setting-default-field",
+          "source": {
+            "project": "django",
+            "release": "4.2.0",
+            "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+            "path": "docs/ref/settings.txt",
+            "heading": "Settings / Core Settings / EMAIL_USE_TLS",
+            "line": 1524,
+            "end_line": 1524,
+            "byte_span": [
+              46297,
+              46315
+            ],
+            "url": "https://github.com/django/django/blob/879e5d587b84e6fc961829611999431778eb9f6a/docs/ref/settings.txt#L1524"
+          },
+          "cosine": 0.6740975975990295,
+          "rrf": 0.015625
+        },
+        {
+          "subject": "USE_I18N",
+          "event_release": null,
+          "literal_value": {
+            "type": "bool",
+            "value": true
+          },
+          "id": "4fb34de8bb7ddea8d2de91a42cd11c804a784cc4bea4a1c0635144b8cb37a9d3",
+          "bm25": null,
+          "snippet": "Default: ``True``",
+          "surface": "framework",
+          "applies_to": "4.2.0",
+          "rule": "setting-default-field",
+          "source": {
+            "project": "django",
+            "release": "4.2.0",
+            "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+            "path": "docs/ref/settings.txt",
+            "heading": "Settings / Core Settings / USE_I18N",
+            "line": 2930,
+            "end_line": 2930,
+            "byte_span": [
+              92299,
+              92316
+            ],
+            "url": "https://github.com/django/django/blob/879e5d587b84e6fc961829611999431778eb9f6a/docs/ref/settings.txt#L2930"
+          },
+          "cosine": 0.6693829894065857,
+          "rrf": 0.015384615384615385
+        }
+      ],
+      "trace": [
+        {
+          "stage": "validation",
+          "outcome": "ok",
+          "us": 9
+        },
+        {
+          "stage": "policy",
+          "outcome": "ok",
+          "us": 4
+        },
+        {
+          "stage": "resolution",
+          "outcome": "resolved",
+          "us": 11
+        },
+        {
+          "stage": "intent",
+          "outcome": "default",
+          "us": 135
+        },
+        {
+          "stage": "partition",
+          "outcome": "resolved",
+          "us": 2833
+        },
+        {
+          "stage": "lexical",
+          "outcome": "complete",
+          "us": 5313
+        },
+        {
+          "stage": "embedding",
+          "outcome": "complete",
+          "us": 911640
+        },
+        {
+          "stage": "embedding_artifact",
+          "outcome": "verified",
+          "us": 31471
+        },
+        {
+          "stage": "similarity",
+          "outcome": "complete",
+          "us": 1550
+        },
+        {
+          "stage": "fusion",
+          "outcome": "complete",
+          "us": 109
+        }
+      ],
+      "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+      "retrieval_method": "hybrid",
+      "fusion": {
+        "rank_constant": 60,
+        "candidate_depth": 20,
+        "top_k": 5
+      },
+      "view_id": "3b03583ead2fe55062ab74dd4600dbf8786ffb65fa01ca613af9571583899275",
+      "eligible_dense_candidates": 295,
+      "status": "evidence_found",
+      "reason": "eligible_ranked_passages"
+    }
+  },
+  "query_memory": {
+    "samples": 29,
+    "available_start": 4038828032,
+    "available_min": 3883646976,
+    "peak_ws": 636313600,
+    "private": 769515520,
+    "peak_commit": 1266724864
+  },
+  "results": {
+    "existing": {
+      "R0": {
+        "cases": 30,
+        "answerable": 22,
+        "hits_at_1": 21,
+        "hits_at_5": 21,
+        "gold_passages": 35,
+        "recalled_at_1": 21,
+        "recalled_at_5": 33,
+        "reciprocal_rank_sum": 21.0,
+        "mrr_at_5": 0.9545454545454546,
+        "returned": 34,
+        "authorized": 34,
+        "eligible": 34,
+        "scope_matches": 34,
+        "wrong_version": 0,
+        "unanswerable": 7,
+        "correct_abstentions": 7,
+        "false_abstentions": 1,
+        "unanswerable_with_evidence": 0,
+        "expected_unknown": 1,
+        "correct_unknown": 1,
+        "statuses": {
+          "evidence_found": 21,
+          "insufficient_evidence": 8,
+          "unknown_version": 1
+        },
+        "latency_us": {
+          "end_to_end": {
+            "n": 30,
+            "p50": 6565.0,
+            "p95": 7793
+          },
+          "validation": {
+            "n": 30,
+            "p50": 5.0,
+            "p95": 7
+          },
+          "policy": {
+            "n": 30,
+            "p50": 2.0,
+            "p95": 3
+          },
+          "resolution": {
+            "n": 30,
+            "p50": 8.0,
+            "p95": 10
+          },
+          "intent": {
+            "n": 29,
+            "p50": 73,
+            "p95": 117
+          },
+          "retrieval": {
+            "n": 24,
+            "p50": 6679.5,
+            "p95": 7643
+          },
+          "citation_instruction": {
+            "n": 1,
+            "p50": 37,
+            "p95": 37
+          }
+        },
+        "dense_candidates": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "categories": {
+          "use-tz": {
+            "cases": 12,
+            "answerable": 12,
+            "hits_at_1": 11,
+            "hits_at_5": 11,
+            "gold_passages": 21,
+            "recalled_at_1": 11,
+            "recalled_at_5": 19,
+            "reciprocal_rank_sum": 11.0,
+            "mrr_at_5": 0.9166666666666666,
+            "returned": 20,
+            "authorized": 20,
+            "eligible": 20,
+            "scope_matches": 20,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 1,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 11,
+              "insufficient_evidence": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 12,
+                "p50": 6980.0,
+                "p95": 7793
+              },
+              "validation": {
+                "n": 12,
+                "p50": 5.0,
+                "p95": 16
+              },
+              "policy": {
+                "n": 12,
+                "p50": 2.0,
+                "p95": 3
+              },
+              "resolution": {
+                "n": 12,
+                "p50": 8.0,
+                "p95": 10
+              },
+              "intent": {
+                "n": 12,
+                "p50": 88.0,
+                "p95": 117
+              },
+              "retrieval": {
+                "n": 11,
+                "p50": 6866,
+                "p95": 7643
+              },
+              "citation_instruction": {
+                "n": 1,
+                "p50": 37,
+                "p95": 37
+              }
+            },
+            "dense_candidates": {
+              "n": 0,
+              "p50": null,
+              "p95": null
+            }
+          },
+          "debug": {
+            "cases": 1,
+            "answerable": 1,
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "gold_passages": 2,
+            "recalled_at_1": 1,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 1.0,
+            "mrr_at_5": 1.0,
+            "returned": 2,
+            "authorized": 2,
+            "eligible": 2,
+            "scope_matches": 2,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 1,
+                "p50": 7345,
+                "p95": 7345
+              },
+              "validation": {
+                "n": 1,
+                "p50": 2,
+                "p95": 2
+              },
+              "policy": {
+                "n": 1,
+                "p50": 1,
+                "p95": 1
+              },
+              "resolution": {
+                "n": 1,
+                "p50": 4,
+                "p95": 4
+              },
+              "intent": {
+                "n": 1,
+                "p50": 66,
+                "p95": 66
+              },
+              "retrieval": {
+                "n": 1,
+                "p50": 7244,
+                "p95": 7244
+              }
+            },
+            "dense_candidates": {
+              "n": 0,
+              "p50": null,
+              "p95": null
+            }
+          },
+          "time-zone": {
+            "cases": 2,
+            "answerable": 2,
+            "hits_at_1": 2,
+            "hits_at_5": 2,
+            "gold_passages": 4,
+            "recalled_at_1": 2,
+            "recalled_at_5": 4,
+            "reciprocal_rank_sum": 2.0,
+            "mrr_at_5": 1.0,
+            "returned": 4,
+            "authorized": 4,
+            "eligible": 4,
+            "scope_matches": 4,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 6532.0,
+                "p95": 6609
+              },
+              "validation": {
+                "n": 2,
+                "p50": 5.0,
+                "p95": 5
+              },
+              "policy": {
+                "n": 2,
+                "p50": 2.0,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 9.0,
+                "p95": 9
+              },
+              "intent": {
+                "n": 2,
+                "p50": 74.0,
+                "p95": 75
+              },
+              "retrieval": {
+                "n": 2,
+                "p50": 6391.0,
+                "p95": 6464
+              }
+            },
+            "dense_candidates": {
+              "n": 0,
+              "p50": null,
+              "p95": null
+            }
+          },
+          "boundary": {
+            "cases": 5,
+            "answerable": 0,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 0,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": null,
+            "returned": 0,
+            "authorized": 0,
+            "eligible": 0,
+            "scope_matches": 0,
+            "wrong_version": 0,
+            "unanswerable": 4,
+            "correct_abstentions": 4,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 1,
+            "correct_unknown": 1,
+            "statuses": {
+              "insufficient_evidence": 4,
+              "unknown_version": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 5,
+                "p50": 58,
+                "p95": 363
+              },
+              "validation": {
+                "n": 5,
+                "p50": 2,
+                "p95": 5
+              },
+              "policy": {
+                "n": 5,
+                "p50": 1,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 5,
+                "p50": 5,
+                "p95": 345
+              },
+              "intent": {
+                "n": 4,
+                "p50": 30.5,
+                "p95": 38
+              }
+            },
+            "dense_candidates": {
+              "n": 0,
+              "p50": null,
+              "p95": null
+            }
+          },
+          "storage-setting-removal": {
+            "cases": 3,
+            "answerable": 2,
+            "hits_at_1": 2,
+            "hits_at_5": 2,
+            "gold_passages": 2,
+            "recalled_at_1": 2,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 2.0,
+            "mrr_at_5": 1.0,
+            "returned": 2,
+            "authorized": 2,
+            "eligible": 2,
+            "scope_matches": 2,
+            "wrong_version": 0,
+            "unanswerable": 1,
+            "correct_abstentions": 1,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2,
+              "insufficient_evidence": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 3,
+                "p50": 7589,
+                "p95": 11220
+              },
+              "validation": {
+                "n": 3,
+                "p50": 5,
+                "p95": 5
+              },
+              "policy": {
+                "n": 3,
+                "p50": 2,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 3,
+                "p50": 9,
+                "p95": 9
+              },
+              "intent": {
+                "n": 3,
+                "p50": 86,
+                "p95": 106
+              },
+              "retrieval": {
+                "n": 3,
+                "p50": 7435,
+                "p95": 11084
+              }
+            },
+            "dense_candidates": {
+              "n": 0,
+              "p50": null,
+              "p95": null
+            }
+          },
+          "storage-overwrite": {
+            "cases": 2,
+            "answerable": 1,
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "gold_passages": 1,
+            "recalled_at_1": 1,
+            "recalled_at_5": 1,
+            "reciprocal_rank_sum": 1.0,
+            "mrr_at_5": 1.0,
+            "returned": 1,
+            "authorized": 1,
+            "eligible": 1,
+            "scope_matches": 1,
+            "wrong_version": 0,
+            "unanswerable": 1,
+            "correct_abstentions": 1,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 1,
+              "insufficient_evidence": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 6338.0,
+                "p95": 6475
+              },
+              "validation": {
+                "n": 2,
+                "p50": 5.0,
+                "p95": 5
+              },
+              "policy": {
+                "n": 2,
+                "p50": 2.0,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 8.0,
+                "p95": 8
+              },
+              "intent": {
+                "n": 2,
+                "p50": 80.0,
+                "p95": 83
+              },
+              "retrieval": {
+                "n": 2,
+                "p50": 6193.5,
+                "p95": 6335
+              }
+            },
+            "dense_candidates": {
+              "n": 0,
+              "p50": null,
+              "p95": null
+            }
+          },
+          "composite-primary-key": {
+            "cases": 2,
+            "answerable": 1,
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "gold_passages": 1,
+            "recalled_at_1": 1,
+            "recalled_at_5": 1,
+            "reciprocal_rank_sum": 1.0,
+            "mrr_at_5": 1.0,
+            "returned": 1,
+            "authorized": 1,
+            "eligible": 1,
+            "scope_matches": 1,
+            "wrong_version": 0,
+            "unanswerable": 1,
+            "correct_abstentions": 1,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 1,
+              "insufficient_evidence": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 6573.5,
+                "p95": 6652
+              },
+              "validation": {
+                "n": 2,
+                "p50": 5.0,
+                "p95": 5
+              },
+              "policy": {
+                "n": 2,
+                "p50": 2.0,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 9.0,
+                "p95": 9
+              },
+              "intent": {
+                "n": 2,
+                "p50": 65.0,
+                "p95": 67
+              },
+              "retrieval": {
+                "n": 2,
+                "p50": 6440.5,
+                "p95": 6522
+              }
+            },
+            "dense_candidates": {
+              "n": 0,
+              "p50": null,
+              "p95": null
+            }
+          },
+          "in-memory-storage": {
+            "cases": 2,
+            "answerable": 2,
+            "hits_at_1": 2,
+            "hits_at_5": 2,
+            "gold_passages": 2,
+            "recalled_at_1": 2,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 2.0,
+            "mrr_at_5": 1.0,
+            "returned": 2,
+            "authorized": 2,
+            "eligible": 2,
+            "scope_matches": 2,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 6710.0,
+                "p95": 7189
+              },
+              "validation": {
+                "n": 2,
+                "p50": 5.0,
+                "p95": 5
+              },
+              "policy": {
+                "n": 2,
+                "p50": 2.0,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 8.0,
+                "p95": 8
+              },
+              "intent": {
+                "n": 2,
+                "p50": 97.5,
+                "p95": 131
+              },
+              "retrieval": {
+                "n": 2,
+                "p50": 6549.5,
+                "p95": 6998
+              }
+            },
+            "dense_candidates": {
+              "n": 0,
+              "p50": null,
+              "p95": null
+            }
+          },
+          "upload-permissions": {
+            "cases": 1,
+            "answerable": 1,
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "gold_passages": 2,
+            "recalled_at_1": 1,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 1.0,
+            "mrr_at_5": 1.0,
+            "returned": 2,
+            "authorized": 2,
+            "eligible": 2,
+            "scope_matches": 2,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 1,
+                "p50": 7345,
+                "p95": 7345
+              },
+              "validation": {
+                "n": 1,
+                "p50": 4,
+                "p95": 4
+              },
+              "policy": {
+                "n": 1,
+                "p50": 2,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 1,
+                "p50": 8,
+                "p95": 8
+              },
+              "intent": {
+                "n": 1,
+                "p50": 67,
+                "p95": 67
+              },
+              "retrieval": {
+                "n": 1,
+                "p50": 7217,
+                "p95": 7217
+              }
+            },
+            "dense_candidates": {
+              "n": 0,
+              "p50": null,
+              "p95": null
+            }
+          }
+        }
+      },
+      "R1": {
+        "cases": 30,
+        "answerable": 22,
+        "hits_at_1": 11,
+        "hits_at_5": 20,
+        "gold_passages": 35,
+        "recalled_at_1": 11,
+        "recalled_at_5": 23,
+        "reciprocal_rank_sum": 14.833333333333334,
+        "mrr_at_5": 0.6742424242424243,
+        "returned": 116,
+        "authorized": 116,
+        "eligible": 40,
+        "scope_matches": 116,
+        "wrong_version": 76,
+        "unanswerable": 7,
+        "correct_abstentions": 4,
+        "false_abstentions": 1,
+        "unanswerable_with_evidence": 3,
+        "expected_unknown": 1,
+        "correct_unknown": 1,
+        "statuses": {
+          "evidence_found": 24,
+          "insufficient_evidence": 5,
+          "unknown_version": 1
+        },
+        "latency_us": {
+          "end_to_end": {
+            "n": 30,
+            "p50": 24314.5,
+            "p95": 33057
+          },
+          "resolution": {
+            "n": 30,
+            "p50": 46.0,
+            "p95": 50
+          },
+          "embedding": {
+            "n": 24,
+            "p50": 16121.0,
+            "p95": 22132
+          },
+          "embedding_artifact": {
+            "n": 24,
+            "p50": 2145.5,
+            "p95": 3766
+          },
+          "similarity": {
+            "n": 24,
+            "p50": 3776.5,
+            "p95": 4875
+          }
+        },
+        "dense_candidates": {
+          "n": 24,
+          "p50": 875.0,
+          "p95": 943
+        },
+        "categories": {
+          "use-tz": {
+            "cases": 12,
+            "answerable": 12,
+            "hits_at_1": 5,
+            "hits_at_5": 11,
+            "gold_passages": 21,
+            "recalled_at_1": 5,
+            "recalled_at_5": 14,
+            "reciprocal_rank_sum": 7.5,
+            "mrr_at_5": 0.625,
+            "returned": 51,
+            "authorized": 51,
+            "eligible": 17,
+            "scope_matches": 51,
+            "wrong_version": 34,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 1,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 11,
+              "insufficient_evidence": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 12,
+                "p50": 27018.0,
+                "p95": 34696
+              },
+              "resolution": {
+                "n": 12,
+                "p50": 46.5,
+                "p95": 54
+              },
+              "embedding": {
+                "n": 11,
+                "p50": 18651,
+                "p95": 24526
+              },
+              "embedding_artifact": {
+                "n": 11,
+                "p50": 2236,
+                "p95": 4145
+              },
+              "similarity": {
+                "n": 11,
+                "p50": 4049,
+                "p95": 5845
+              }
+            },
+            "dense_candidates": {
+              "n": 11,
+              "p50": 875,
+              "p95": 876
+            }
+          },
+          "debug": {
+            "cases": 1,
+            "answerable": 1,
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "gold_passages": 2,
+            "recalled_at_1": 1,
+            "recalled_at_5": 1,
+            "reciprocal_rank_sum": 1.0,
+            "mrr_at_5": 1.0,
+            "returned": 5,
+            "authorized": 5,
+            "eligible": 1,
+            "scope_matches": 5,
+            "wrong_version": 4,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 1,
+                "p50": 25833,
+                "p95": 25833
+              },
+              "resolution": {
+                "n": 1,
+                "p50": 11,
+                "p95": 11
+              },
+              "embedding": {
+                "n": 1,
+                "p50": 16406,
+                "p95": 16406
+              },
+              "embedding_artifact": {
+                "n": 1,
+                "p50": 2725,
+                "p95": 2725
+              },
+              "similarity": {
+                "n": 1,
+                "p50": 3931,
+                "p95": 3931
+              }
+            },
+            "dense_candidates": {
+              "n": 1,
+              "p50": 875,
+              "p95": 875
+            }
+          },
+          "time-zone": {
+            "cases": 2,
+            "answerable": 2,
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "gold_passages": 4,
+            "recalled_at_1": 1,
+            "recalled_at_5": 1,
+            "reciprocal_rank_sum": 1.0,
+            "mrr_at_5": 0.5,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 3,
+            "scope_matches": 10,
+            "wrong_version": 7,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 23938.0,
+                "p95": 25614
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 47.5,
+                "p95": 48
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 14964.0,
+                "p95": 15994
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 2169.0,
+                "p95": 2270
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 3609.0,
+                "p95": 3751
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 875.0,
+              "p95": 875
+            }
+          },
+          "boundary": {
+            "cases": 5,
+            "answerable": 0,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 0,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": null,
+            "returned": 0,
+            "authorized": 0,
+            "eligible": 0,
+            "scope_matches": 0,
+            "wrong_version": 0,
+            "unanswerable": 4,
+            "correct_abstentions": 4,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 1,
+            "correct_unknown": 1,
+            "statuses": {
+              "insufficient_evidence": 4,
+              "unknown_version": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 5,
+                "p50": 32,
+                "p95": 85
+              },
+              "resolution": {
+                "n": 5,
+                "p50": 13,
+                "p95": 47
+              }
+            },
+            "dense_candidates": {
+              "n": 0,
+              "p50": null,
+              "p95": null
+            }
+          },
+          "storage-setting-removal": {
+            "cases": 3,
+            "answerable": 2,
+            "hits_at_1": 1,
+            "hits_at_5": 2,
+            "gold_passages": 2,
+            "recalled_at_1": 1,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 1.5,
+            "mrr_at_5": 0.75,
+            "returned": 15,
+            "authorized": 15,
+            "eligible": 5,
+            "scope_matches": 15,
+            "wrong_version": 10,
+            "unanswerable": 1,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 1,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 3
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 3,
+                "p50": 23528,
+                "p95": 26872
+              },
+              "resolution": {
+                "n": 3,
+                "p50": 45,
+                "p95": 46
+              },
+              "embedding": {
+                "n": 3,
+                "p50": 14467,
+                "p95": 18726
+              },
+              "embedding_artifact": {
+                "n": 3,
+                "p50": 1923,
+                "p95": 2436
+              },
+              "similarity": {
+                "n": 3,
+                "p50": 3496,
+                "p95": 3858
+              }
+            },
+            "dense_candidates": {
+              "n": 3,
+              "p50": 875,
+              "p95": 875
+            }
+          },
+          "storage-overwrite": {
+            "cases": 2,
+            "answerable": 1,
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "gold_passages": 1,
+            "recalled_at_1": 1,
+            "recalled_at_5": 1,
+            "reciprocal_rank_sum": 1.0,
+            "mrr_at_5": 1.0,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 4,
+            "scope_matches": 10,
+            "wrong_version": 6,
+            "unanswerable": 1,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 1,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 26031.0,
+                "p95": 26045
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 46.0,
+                "p95": 47
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 16359.0,
+                "p95": 16542
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 2392.5,
+                "p95": 2505
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 3870.0,
+                "p95": 4215
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 875.0,
+              "p95": 875
+            }
+          },
+          "composite-primary-key": {
+            "cases": 2,
+            "answerable": 1,
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "gold_passages": 1,
+            "recalled_at_1": 1,
+            "recalled_at_5": 1,
+            "reciprocal_rank_sum": 1.0,
+            "mrr_at_5": 1.0,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 4,
+            "scope_matches": 10,
+            "wrong_version": 6,
+            "unanswerable": 1,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 1,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 22904.0,
+                "p95": 22914
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 46.0,
+                "p95": 46
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 14282.0,
+                "p95": 14381
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 2069.5,
+                "p95": 2073
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 3764.5,
+                "p95": 3874
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 943.0,
+              "p95": 943
+            }
+          },
+          "in-memory-storage": {
+            "cases": 2,
+            "answerable": 2,
+            "hits_at_1": 0,
+            "hits_at_5": 2,
+            "gold_passages": 2,
+            "recalled_at_1": 0,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 0.8333333333333333,
+            "mrr_at_5": 0.41666666666666663,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 4,
+            "scope_matches": 10,
+            "wrong_version": 6,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 22425.0,
+                "p95": 22680
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 46.0,
+                "p95": 47
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 14154.5,
+                "p95": 14418
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 2033.0,
+                "p95": 2174
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 3556.5,
+                "p95": 3573
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 943.0,
+              "p95": 943
+            }
+          },
+          "upload-permissions": {
+            "cases": 1,
+            "answerable": 1,
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "gold_passages": 2,
+            "recalled_at_1": 1,
+            "recalled_at_5": 1,
+            "reciprocal_rank_sum": 1.0,
+            "mrr_at_5": 1.0,
+            "returned": 5,
+            "authorized": 5,
+            "eligible": 2,
+            "scope_matches": 5,
+            "wrong_version": 3,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 1,
+                "p50": 27709,
+                "p95": 27709
+              },
+              "resolution": {
+                "n": 1,
+                "p50": 44,
+                "p95": 44
+              },
+              "embedding": {
+                "n": 1,
+                "p50": 19127,
+                "p95": 19127
+              },
+              "embedding_artifact": {
+                "n": 1,
+                "p50": 2117,
+                "p95": 2117
+              },
+              "similarity": {
+                "n": 1,
+                "p50": 3821,
+                "p95": 3821
+              }
+            },
+            "dense_candidates": {
+              "n": 1,
+              "p50": 875,
+              "p95": 875
+            }
+          }
+        }
+      },
+      "R2": {
+        "cases": 30,
+        "answerable": 22,
+        "hits_at_1": 19,
+        "hits_at_5": 21,
+        "gold_passages": 35,
+        "recalled_at_1": 19,
+        "recalled_at_5": 33,
+        "reciprocal_rank_sum": 19.833333333333332,
+        "mrr_at_5": 0.9015151515151515,
+        "returned": 116,
+        "authorized": 116,
+        "eligible": 116,
+        "scope_matches": 116,
+        "wrong_version": 0,
+        "unanswerable": 7,
+        "correct_abstentions": 4,
+        "false_abstentions": 1,
+        "unanswerable_with_evidence": 3,
+        "expected_unknown": 1,
+        "correct_unknown": 1,
+        "statuses": {
+          "evidence_found": 24,
+          "insufficient_evidence": 5,
+          "unknown_version": 1
+        },
+        "latency_us": {
+          "end_to_end": {
+            "n": 30,
+            "p50": 19890.5,
+            "p95": 24286
+          },
+          "validation": {
+            "n": 30,
+            "p50": 5.0,
+            "p95": 6
+          },
+          "policy": {
+            "n": 30,
+            "p50": 2.0,
+            "p95": 2
+          },
+          "resolution": {
+            "n": 30,
+            "p50": 9.0,
+            "p95": 14
+          },
+          "intent": {
+            "n": 29,
+            "p50": 33,
+            "p95": 61
+          },
+          "partition": {
+            "n": 24,
+            "p50": 2229.0,
+            "p95": 3012
+          },
+          "embedding": {
+            "n": 24,
+            "p50": 15465.5,
+            "p95": 19222
+          },
+          "embedding_artifact": {
+            "n": 24,
+            "p50": 1078.5,
+            "p95": 1745
+          },
+          "similarity": {
+            "n": 24,
+            "p50": 1332.0,
+            "p95": 1774
+          },
+          "citation_instruction": {
+            "n": 1,
+            "p50": 21,
+            "p95": 21
+          }
+        },
+        "dense_candidates": {
+          "n": 24,
+          "p50": 291.0,
+          "p95": 314
+        },
+        "categories": {
+          "use-tz": {
+            "cases": 12,
+            "answerable": 12,
+            "hits_at_1": 10,
+            "hits_at_5": 11,
+            "gold_passages": 21,
+            "recalled_at_1": 10,
+            "recalled_at_5": 19,
+            "reciprocal_rank_sum": 10.5,
+            "mrr_at_5": 0.875,
+            "returned": 51,
+            "authorized": 51,
+            "eligible": 51,
+            "scope_matches": 51,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 1,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 11,
+              "insufficient_evidence": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 12,
+                "p50": 19687.0,
+                "p95": 22679
+              },
+              "validation": {
+                "n": 12,
+                "p50": 5.0,
+                "p95": 6
+              },
+              "policy": {
+                "n": 12,
+                "p50": 2.0,
+                "p95": 3
+              },
+              "resolution": {
+                "n": 12,
+                "p50": 9.0,
+                "p95": 164
+              },
+              "intent": {
+                "n": 12,
+                "p50": 40.5,
+                "p95": 78
+              },
+              "partition": {
+                "n": 11,
+                "p50": 2158,
+                "p95": 2829
+              },
+              "embedding": {
+                "n": 11,
+                "p50": 15120,
+                "p95": 17893
+              },
+              "embedding_artifact": {
+                "n": 11,
+                "p50": 1062,
+                "p95": 1103
+              },
+              "similarity": {
+                "n": 11,
+                "p50": 1304,
+                "p95": 1389
+              },
+              "citation_instruction": {
+                "n": 1,
+                "p50": 21,
+                "p95": 21
+              }
+            },
+            "dense_candidates": {
+              "n": 11,
+              "p50": 291,
+              "p95": 295
+            }
+          },
+          "debug": {
+            "cases": 1,
+            "answerable": 1,
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "gold_passages": 2,
+            "recalled_at_1": 1,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 1.0,
+            "mrr_at_5": 1.0,
+            "returned": 5,
+            "authorized": 5,
+            "eligible": 5,
+            "scope_matches": 5,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 1,
+                "p50": 20297,
+                "p95": 20297
+              },
+              "validation": {
+                "n": 1,
+                "p50": 2,
+                "p95": 2
+              },
+              "policy": {
+                "n": 1,
+                "p50": 1,
+                "p95": 1
+              },
+              "resolution": {
+                "n": 1,
+                "p50": 3,
+                "p95": 3
+              },
+              "intent": {
+                "n": 1,
+                "p50": 26,
+                "p95": 26
+              },
+              "partition": {
+                "n": 1,
+                "p50": 2248,
+                "p95": 2248
+              },
+              "embedding": {
+                "n": 1,
+                "p50": 15466,
+                "p95": 15466
+              },
+              "embedding_artifact": {
+                "n": 1,
+                "p50": 1090,
+                "p95": 1090
+              },
+              "similarity": {
+                "n": 1,
+                "p50": 1384,
+                "p95": 1384
+              }
+            },
+            "dense_candidates": {
+              "n": 1,
+              "p50": 295,
+              "p95": 295
+            }
+          },
+          "time-zone": {
+            "cases": 2,
+            "answerable": 2,
+            "hits_at_1": 1,
+            "hits_at_5": 2,
+            "gold_passages": 4,
+            "recalled_at_1": 1,
+            "recalled_at_5": 4,
+            "reciprocal_rank_sum": 1.3333333333333333,
+            "mrr_at_5": 0.6666666666666666,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 10,
+            "scope_matches": 10,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 21752.5,
+                "p95": 24286
+              },
+              "validation": {
+                "n": 2,
+                "p50": 6.0,
+                "p95": 7
+              },
+              "policy": {
+                "n": 2,
+                "p50": 2.0,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 9.5,
+                "p95": 10
+              },
+              "intent": {
+                "n": 2,
+                "p50": 33.5,
+                "p95": 34
+              },
+              "partition": {
+                "n": 2,
+                "p50": 2355.0,
+                "p95": 2473
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 16849.0,
+                "p95": 19222
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 1113.5,
+                "p95": 1145
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 1261.0,
+                "p95": 1263
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 290.0,
+              "p95": 291
+            }
+          },
+          "boundary": {
+            "cases": 5,
+            "answerable": 0,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 0,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": null,
+            "returned": 0,
+            "authorized": 0,
+            "eligible": 0,
+            "scope_matches": 0,
+            "wrong_version": 0,
+            "unanswerable": 4,
+            "correct_abstentions": 4,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 1,
+            "correct_unknown": 1,
+            "statuses": {
+              "insufficient_evidence": 4,
+              "unknown_version": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 5,
+                "p50": 36,
+                "p95": 98
+              },
+              "validation": {
+                "n": 5,
+                "p50": 1,
+                "p95": 5
+              },
+              "policy": {
+                "n": 5,
+                "p50": 0,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 5,
+                "p50": 4,
+                "p95": 10
+              },
+              "intent": {
+                "n": 4,
+                "p50": 27.0,
+                "p95": 36
+              }
+            },
+            "dense_candidates": {
+              "n": 0,
+              "p50": null,
+              "p95": null
+            }
+          },
+          "storage-setting-removal": {
+            "cases": 3,
+            "answerable": 2,
+            "hits_at_1": 2,
+            "hits_at_5": 2,
+            "gold_passages": 2,
+            "recalled_at_1": 2,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 2.0,
+            "mrr_at_5": 1.0,
+            "returned": 15,
+            "authorized": 15,
+            "eligible": 15,
+            "scope_matches": 15,
+            "wrong_version": 0,
+            "unanswerable": 1,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 1,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 3
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 3,
+                "p50": 21016,
+                "p95": 22154
+              },
+              "validation": {
+                "n": 3,
+                "p50": 5,
+                "p95": 6
+              },
+              "policy": {
+                "n": 3,
+                "p50": 2,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 3,
+                "p50": 11,
+                "p95": 11
+              },
+              "intent": {
+                "n": 3,
+                "p50": 33,
+                "p95": 41
+              },
+              "partition": {
+                "n": 3,
+                "p50": 2762,
+                "p95": 3012
+              },
+              "embedding": {
+                "n": 3,
+                "p50": 15502,
+                "p95": 16458
+              },
+              "embedding_artifact": {
+                "n": 3,
+                "p50": 1165,
+                "p95": 1659
+              },
+              "similarity": {
+                "n": 3,
+                "p50": 1339,
+                "p95": 1368
+              }
+            },
+            "dense_candidates": {
+              "n": 3,
+              "p50": 289,
+              "p95": 295
+            }
+          },
+          "storage-overwrite": {
+            "cases": 2,
+            "answerable": 1,
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "gold_passages": 1,
+            "recalled_at_1": 1,
+            "recalled_at_5": 1,
+            "reciprocal_rank_sum": 1.0,
+            "mrr_at_5": 1.0,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 10,
+            "scope_matches": 10,
+            "wrong_version": 0,
+            "unanswerable": 1,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 1,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 25015.0,
+                "p95": 28071
+              },
+              "validation": {
+                "n": 2,
+                "p50": 5.5,
+                "p95": 6
+              },
+              "policy": {
+                "n": 2,
+                "p50": 2.0,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 10.0,
+                "p95": 11
+              },
+              "intent": {
+                "n": 2,
+                "p50": 38.5,
+                "p95": 44
+              },
+              "partition": {
+                "n": 2,
+                "p50": 3738.5,
+                "p95": 4985
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 18121.5,
+                "p95": 19783
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 1398.5,
+                "p95": 1745
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 1571.0,
+                "p95": 1774
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 290.0,
+              "p95": 291
+            }
+          },
+          "composite-primary-key": {
+            "cases": 2,
+            "answerable": 1,
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "gold_passages": 1,
+            "recalled_at_1": 1,
+            "recalled_at_5": 1,
+            "reciprocal_rank_sum": 1.0,
+            "mrr_at_5": 1.0,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 10,
+            "scope_matches": 10,
+            "wrong_version": 0,
+            "unanswerable": 1,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 1,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 19176.0,
+                "p95": 19897
+              },
+              "validation": {
+                "n": 2,
+                "p50": 5.0,
+                "p95": 5
+              },
+              "policy": {
+                "n": 2,
+                "p50": 2.0,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 9.5,
+                "p95": 10
+              },
+              "intent": {
+                "n": 2,
+                "p50": 30.0,
+                "p95": 32
+              },
+              "partition": {
+                "n": 2,
+                "p50": 2152.5,
+                "p95": 2221
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 14482.5,
+                "p95": 15199
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 1070.5,
+                "p95": 1092
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 1316.0,
+                "p95": 1366
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 313.0,
+              "p95": 314
+            }
+          },
+          "in-memory-storage": {
+            "cases": 2,
+            "answerable": 2,
+            "hits_at_1": 2,
+            "hits_at_5": 2,
+            "gold_passages": 2,
+            "recalled_at_1": 2,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 2.0,
+            "mrr_at_5": 1.0,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 10,
+            "scope_matches": 10,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 20059.5,
+                "p95": 20498
+              },
+              "validation": {
+                "n": 2,
+                "p50": 5.0,
+                "p95": 5
+              },
+              "policy": {
+                "n": 2,
+                "p50": 2.0,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 9.0,
+                "p95": 9
+              },
+              "intent": {
+                "n": 2,
+                "p50": 31.0,
+                "p95": 33
+              },
+              "partition": {
+                "n": 2,
+                "p50": 2238.5,
+                "p95": 2257
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 14567.5,
+                "p95": 15465
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 1366.0,
+                "p95": 1773
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 1728.0,
+                "p95": 1798
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 314.5,
+              "p95": 317
+            }
+          },
+          "upload-permissions": {
+            "cases": 1,
+            "answerable": 1,
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "gold_passages": 2,
+            "recalled_at_1": 1,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 1.0,
+            "mrr_at_5": 1.0,
+            "returned": 5,
+            "authorized": 5,
+            "eligible": 5,
+            "scope_matches": 5,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 1,
+                "p50": 20784,
+                "p95": 20784
+              },
+              "validation": {
+                "n": 1,
+                "p50": 5,
+                "p95": 5
+              },
+              "policy": {
+                "n": 1,
+                "p50": 2,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 1,
+                "p50": 9,
+                "p95": 9
+              },
+              "intent": {
+                "n": 1,
+                "p50": 33,
+                "p95": 33
+              },
+              "partition": {
+                "n": 1,
+                "p50": 2162,
+                "p95": 2162
+              },
+              "embedding": {
+                "n": 1,
+                "p50": 15634,
+                "p95": 15634
+              },
+              "embedding_artifact": {
+                "n": 1,
+                "p50": 1205,
+                "p95": 1205
+              },
+              "similarity": {
+                "n": 1,
+                "p50": 1606,
+                "p95": 1606
+              }
+            },
+            "dense_candidates": {
+              "n": 1,
+              "p50": 289,
+              "p95": 289
+            }
+          }
+        }
+      },
+      "R3": {
+        "cases": 30,
+        "answerable": 22,
+        "hits_at_1": 21,
+        "hits_at_5": 21,
+        "gold_passages": 35,
+        "recalled_at_1": 21,
+        "recalled_at_5": 33,
+        "reciprocal_rank_sum": 21.0,
+        "mrr_at_5": 0.9545454545454546,
+        "returned": 116,
+        "authorized": 116,
+        "eligible": 116,
+        "scope_matches": 116,
+        "wrong_version": 0,
+        "unanswerable": 7,
+        "correct_abstentions": 4,
+        "false_abstentions": 1,
+        "unanswerable_with_evidence": 3,
+        "expected_unknown": 1,
+        "correct_unknown": 1,
+        "statuses": {
+          "evidence_found": 24,
+          "insufficient_evidence": 5,
+          "unknown_version": 1
+        },
+        "latency_us": {
+          "end_to_end": {
+            "n": 30,
+            "p50": 24633.5,
+            "p95": 30847
+          },
+          "validation": {
+            "n": 30,
+            "p50": 5.0,
+            "p95": 7
+          },
+          "policy": {
+            "n": 30,
+            "p50": 2.0,
+            "p95": 2
+          },
+          "resolution": {
+            "n": 30,
+            "p50": 8.0,
+            "p95": 14
+          },
+          "intent": {
+            "n": 29,
+            "p50": 79,
+            "p95": 131
+          },
+          "partition": {
+            "n": 24,
+            "p50": 2282.5,
+            "p95": 2875
+          },
+          "lexical": {
+            "n": 24,
+            "p50": 4560.5,
+            "p95": 5600
+          },
+          "embedding": {
+            "n": 24,
+            "p50": 15191.0,
+            "p95": 18697
+          },
+          "embedding_artifact": {
+            "n": 24,
+            "p50": 1124.5,
+            "p95": 1709
+          },
+          "similarity": {
+            "n": 24,
+            "p50": 1337.5,
+            "p95": 2385
+          },
+          "fusion": {
+            "n": 24,
+            "p50": 100.0,
+            "p95": 208
+          },
+          "citation_instruction": {
+            "n": 1,
+            "p50": 20,
+            "p95": 20
+          }
+        },
+        "dense_candidates": {
+          "n": 24,
+          "p50": 291.0,
+          "p95": 314
+        },
+        "categories": {
+          "use-tz": {
+            "cases": 12,
+            "answerable": 12,
+            "hits_at_1": 11,
+            "hits_at_5": 11,
+            "gold_passages": 21,
+            "recalled_at_1": 11,
+            "recalled_at_5": 19,
+            "reciprocal_rank_sum": 11.0,
+            "mrr_at_5": 0.9166666666666666,
+            "returned": 51,
+            "authorized": 51,
+            "eligible": 51,
+            "scope_matches": 51,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 1,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 11,
+              "insufficient_evidence": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 12,
+                "p50": 25160.5,
+                "p95": 28875
+              },
+              "validation": {
+                "n": 12,
+                "p50": 5.0,
+                "p95": 7
+              },
+              "policy": {
+                "n": 12,
+                "p50": 2.0,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 12,
+                "p50": 8.0,
+                "p95": 10
+              },
+              "intent": {
+                "n": 12,
+                "p50": 80.0,
+                "p95": 131
+              },
+              "partition": {
+                "n": 11,
+                "p50": 2295,
+                "p95": 2875
+              },
+              "lexical": {
+                "n": 11,
+                "p50": 4520,
+                "p95": 5221
+              },
+              "embedding": {
+                "n": 11,
+                "p50": 15171,
+                "p95": 18697
+              },
+              "embedding_artifact": {
+                "n": 11,
+                "p50": 1146,
+                "p95": 2014
+              },
+              "similarity": {
+                "n": 11,
+                "p50": 1305,
+                "p95": 2685
+              },
+              "fusion": {
+                "n": 11,
+                "p50": 112,
+                "p95": 208
+              },
+              "citation_instruction": {
+                "n": 1,
+                "p50": 20,
+                "p95": 20
+              }
+            },
+            "dense_candidates": {
+              "n": 11,
+              "p50": 291,
+              "p95": 295
+            }
+          },
+          "debug": {
+            "cases": 1,
+            "answerable": 1,
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "gold_passages": 2,
+            "recalled_at_1": 1,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 1.0,
+            "mrr_at_5": 1.0,
+            "returned": 5,
+            "authorized": 5,
+            "eligible": 5,
+            "scope_matches": 5,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 1,
+                "p50": 49520,
+                "p95": 49520
+              },
+              "validation": {
+                "n": 1,
+                "p50": 2,
+                "p95": 2
+              },
+              "policy": {
+                "n": 1,
+                "p50": 1,
+                "p95": 1
+              },
+              "resolution": {
+                "n": 1,
+                "p50": 3,
+                "p95": 3
+              },
+              "intent": {
+                "n": 1,
+                "p50": 74,
+                "p95": 74
+              },
+              "partition": {
+                "n": 1,
+                "p50": 3216,
+                "p95": 3216
+              },
+              "lexical": {
+                "n": 1,
+                "p50": 27062,
+                "p95": 27062
+              },
+              "embedding": {
+                "n": 1,
+                "p50": 15211,
+                "p95": 15211
+              },
+              "embedding_artifact": {
+                "n": 1,
+                "p50": 1537,
+                "p95": 1537
+              },
+              "similarity": {
+                "n": 1,
+                "p50": 2263,
+                "p95": 2263
+              },
+              "fusion": {
+                "n": 1,
+                "p50": 117,
+                "p95": 117
+              }
+            },
+            "dense_candidates": {
+              "n": 1,
+              "p50": 295,
+              "p95": 295
+            }
+          },
+          "time-zone": {
+            "cases": 2,
+            "answerable": 2,
+            "hits_at_1": 2,
+            "hits_at_5": 2,
+            "gold_passages": 4,
+            "recalled_at_1": 2,
+            "recalled_at_5": 4,
+            "reciprocal_rank_sum": 2.0,
+            "mrr_at_5": 1.0,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 10,
+            "scope_matches": 10,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 26398.0,
+                "p95": 27069
+              },
+              "validation": {
+                "n": 2,
+                "p50": 4.5,
+                "p95": 5
+              },
+              "policy": {
+                "n": 2,
+                "p50": 2.0,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 8.0,
+                "p95": 8
+              },
+              "intent": {
+                "n": 2,
+                "p50": 82.5,
+                "p95": 92
+              },
+              "partition": {
+                "n": 2,
+                "p50": 2518.5,
+                "p95": 2855
+              },
+              "lexical": {
+                "n": 2,
+                "p50": 5526.0,
+                "p95": 5600
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 15052.5,
+                "p95": 15342
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 1188.0,
+                "p95": 1347
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 1848.0,
+                "p95": 2385
+              },
+              "fusion": {
+                "n": 2,
+                "p50": 104.5,
+                "p95": 118
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 290.0,
+              "p95": 291
+            }
+          },
+          "boundary": {
+            "cases": 5,
+            "answerable": 0,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 0,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": null,
+            "returned": 0,
+            "authorized": 0,
+            "eligible": 0,
+            "scope_matches": 0,
+            "wrong_version": 0,
+            "unanswerable": 4,
+            "correct_abstentions": 4,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 1,
+            "correct_unknown": 1,
+            "statuses": {
+              "insufficient_evidence": 4,
+              "unknown_version": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 5,
+                "p50": 96,
+                "p95": 293
+              },
+              "validation": {
+                "n": 5,
+                "p50": 4,
+                "p95": 5
+              },
+              "policy": {
+                "n": 5,
+                "p50": 1,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 5,
+                "p50": 9,
+                "p95": 150
+              },
+              "intent": {
+                "n": 4,
+                "p50": 59.5,
+                "p95": 221
+              }
+            },
+            "dense_candidates": {
+              "n": 0,
+              "p50": null,
+              "p95": null
+            }
+          },
+          "storage-setting-removal": {
+            "cases": 3,
+            "answerable": 2,
+            "hits_at_1": 2,
+            "hits_at_5": 2,
+            "gold_passages": 2,
+            "recalled_at_1": 2,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 2.0,
+            "mrr_at_5": 1.0,
+            "returned": 15,
+            "authorized": 15,
+            "eligible": 15,
+            "scope_matches": 15,
+            "wrong_version": 0,
+            "unanswerable": 1,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 1,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 3
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 3,
+                "p50": 23692,
+                "p95": 23996
+              },
+              "validation": {
+                "n": 3,
+                "p50": 5,
+                "p95": 5
+              },
+              "policy": {
+                "n": 3,
+                "p50": 2,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 3,
+                "p50": 8,
+                "p95": 8
+              },
+              "intent": {
+                "n": 3,
+                "p50": 78,
+                "p95": 78
+              },
+              "partition": {
+                "n": 3,
+                "p50": 2150,
+                "p95": 2270
+              },
+              "lexical": {
+                "n": 3,
+                "p50": 4278,
+                "p95": 4571
+              },
+              "embedding": {
+                "n": 3,
+                "p50": 14535,
+                "p95": 15117
+              },
+              "embedding_artifact": {
+                "n": 3,
+                "p50": 1036,
+                "p95": 1119
+              },
+              "similarity": {
+                "n": 3,
+                "p50": 1280,
+                "p95": 1342
+              },
+              "fusion": {
+                "n": 3,
+                "p50": 95,
+                "p95": 99
+              }
+            },
+            "dense_candidates": {
+              "n": 3,
+              "p50": 289,
+              "p95": 295
+            }
+          },
+          "storage-overwrite": {
+            "cases": 2,
+            "answerable": 1,
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "gold_passages": 1,
+            "recalled_at_1": 1,
+            "recalled_at_5": 1,
+            "reciprocal_rank_sum": 1.0,
+            "mrr_at_5": 1.0,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 10,
+            "scope_matches": 10,
+            "wrong_version": 0,
+            "unanswerable": 1,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 1,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 26427.5,
+                "p95": 26861
+              },
+              "validation": {
+                "n": 2,
+                "p50": 5.0,
+                "p95": 5
+              },
+              "policy": {
+                "n": 2,
+                "p50": 1.5,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 8.0,
+                "p95": 8
+              },
+              "intent": {
+                "n": 2,
+                "p50": 92.5,
+                "p95": 94
+              },
+              "partition": {
+                "n": 2,
+                "p50": 2243.5,
+                "p95": 2251
+              },
+              "lexical": {
+                "n": 2,
+                "p50": 4275.0,
+                "p95": 4306
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 17053.5,
+                "p95": 17740
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 1027.0,
+                "p95": 1048
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 1563.5,
+                "p95": 1792
+              },
+              "fusion": {
+                "n": 2,
+                "p50": 97.5,
+                "p95": 102
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 290.0,
+              "p95": 291
+            }
+          },
+          "composite-primary-key": {
+            "cases": 2,
+            "answerable": 1,
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "gold_passages": 1,
+            "recalled_at_1": 1,
+            "recalled_at_5": 1,
+            "reciprocal_rank_sum": 1.0,
+            "mrr_at_5": 1.0,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 10,
+            "scope_matches": 10,
+            "wrong_version": 0,
+            "unanswerable": 1,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 1,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 26145.5,
+                "p95": 27502
+              },
+              "validation": {
+                "n": 2,
+                "p50": 5.0,
+                "p95": 5
+              },
+              "policy": {
+                "n": 2,
+                "p50": 1.5,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 8.0,
+                "p95": 8
+              },
+              "intent": {
+                "n": 2,
+                "p50": 96.5,
+                "p95": 114
+              },
+              "partition": {
+                "n": 2,
+                "p50": 2355.5,
+                "p95": 2456
+              },
+              "lexical": {
+                "n": 2,
+                "p50": 5468.0,
+                "p95": 5594
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 15115.0,
+                "p95": 16076
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 1151.5,
+                "p95": 1322
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 1792.5,
+                "p95": 2265
+              },
+              "fusion": {
+                "n": 2,
+                "p50": 90.0,
+                "p95": 92
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 313.0,
+              "p95": 314
+            }
+          },
+          "in-memory-storage": {
+            "cases": 2,
+            "answerable": 2,
+            "hits_at_1": 2,
+            "hits_at_5": 2,
+            "gold_passages": 2,
+            "recalled_at_1": 2,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 2.0,
+            "mrr_at_5": 1.0,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 10,
+            "scope_matches": 10,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 25100.5,
+                "p95": 26264
+              },
+              "validation": {
+                "n": 2,
+                "p50": 5.0,
+                "p95": 5
+              },
+              "policy": {
+                "n": 2,
+                "p50": 1.0,
+                "p95": 1
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 8.0,
+                "p95": 8
+              },
+              "intent": {
+                "n": 2,
+                "p50": 73.5,
+                "p95": 75
+              },
+              "partition": {
+                "n": 2,
+                "p50": 2349.0,
+                "p95": 2361
+              },
+              "lexical": {
+                "n": 2,
+                "p50": 4632.0,
+                "p95": 4708
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 14825.5,
+                "p95": 15383
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 1366.0,
+                "p95": 1709
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 1590.0,
+                "p95": 1840
+              },
+              "fusion": {
+                "n": 2,
+                "p50": 180.5,
+                "p95": 251
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 314.5,
+              "p95": 317
+            }
+          },
+          "upload-permissions": {
+            "cases": 1,
+            "answerable": 1,
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "gold_passages": 2,
+            "recalled_at_1": 1,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 1.0,
+            "mrr_at_5": 1.0,
+            "returned": 5,
+            "authorized": 5,
+            "eligible": 5,
+            "scope_matches": 5,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 1,
+                "p50": 30847,
+                "p95": 30847
+              },
+              "validation": {
+                "n": 1,
+                "p50": 5,
+                "p95": 5
+              },
+              "policy": {
+                "n": 1,
+                "p50": 2,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 1,
+                "p50": 9,
+                "p95": 9
+              },
+              "intent": {
+                "n": 1,
+                "p50": 83,
+                "p95": 83
+              },
+              "partition": {
+                "n": 1,
+                "p50": 2408,
+                "p95": 2408
+              },
+              "lexical": {
+                "n": 1,
+                "p50": 4529,
+                "p95": 4529
+              },
+              "embedding": {
+                "n": 1,
+                "p50": 21080,
+                "p95": 21080
+              },
+              "embedding_artifact": {
+                "n": 1,
+                "p50": 1088,
+                "p95": 1088
+              },
+              "similarity": {
+                "n": 1,
+                "p50": 1480,
+                "p95": 1480
+              },
+              "fusion": {
+                "n": 1,
+                "p50": 101,
+                "p95": 101
+              }
+            },
+            "dense_candidates": {
+              "n": 1,
+              "p50": 289,
+              "p95": 289
+            }
+          }
+        }
+      }
+    },
+    "challenge": {
+      "R0": {
+        "cases": 15,
+        "answerable": 11,
+        "hits_at_1": 0,
+        "hits_at_5": 0,
+        "gold_passages": 14,
+        "recalled_at_1": 0,
+        "recalled_at_5": 0,
+        "reciprocal_rank_sum": 0.0,
+        "mrr_at_5": 0.0,
+        "returned": 0,
+        "authorized": 0,
+        "eligible": 0,
+        "scope_matches": 0,
+        "wrong_version": 0,
+        "unanswerable": 4,
+        "correct_abstentions": 4,
+        "false_abstentions": 11,
+        "unanswerable_with_evidence": 0,
+        "expected_unknown": 0,
+        "correct_unknown": 0,
+        "statuses": {
+          "insufficient_evidence": 15
+        },
+        "latency_us": {
+          "end_to_end": {
+            "n": 15,
+            "p50": 6822,
+            "p95": 7925
+          },
+          "validation": {
+            "n": 15,
+            "p50": 5,
+            "p95": 6
+          },
+          "policy": {
+            "n": 15,
+            "p50": 2,
+            "p95": 24
+          },
+          "resolution": {
+            "n": 15,
+            "p50": 8,
+            "p95": 22
+          },
+          "intent": {
+            "n": 15,
+            "p50": 79,
+            "p95": 116
+          },
+          "retrieval": {
+            "n": 12,
+            "p50": 6965.0,
+            "p95": 7780
+          }
+        },
+        "dense_candidates": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "categories": {
+          "version-sensitive": {
+            "cases": 4,
+            "answerable": 4,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 6,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": 0.0,
+            "returned": 0,
+            "authorized": 0,
+            "eligible": 0,
+            "scope_matches": 0,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 4,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "insufficient_evidence": 4
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 4,
+                "p50": 6406.5,
+                "p95": 7068
+              },
+              "validation": {
+                "n": 4,
+                "p50": 4.5,
+                "p95": 6
+              },
+              "policy": {
+                "n": 4,
+                "p50": 2.0,
+                "p95": 24
+              },
+              "resolution": {
+                "n": 4,
+                "p50": 8.0,
+                "p95": 22
+              },
+              "intent": {
+                "n": 4,
+                "p50": 83.5,
+                "p95": 116
+              },
+              "retrieval": {
+                "n": 4,
+                "p50": 6213.0,
+                "p95": 6922
+              }
+            },
+            "dense_candidates": {
+              "n": 0,
+              "p50": null,
+              "p95": null
+            }
+          },
+          "scope-paraphrase": {
+            "cases": 2,
+            "answerable": 2,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 2,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": 0.0,
+            "returned": 0,
+            "authorized": 0,
+            "eligible": 0,
+            "scope_matches": 0,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 2,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "insufficient_evidence": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 6854.5,
+                "p95": 7902
+              },
+              "validation": {
+                "n": 2,
+                "p50": 5.0,
+                "p95": 5
+              },
+              "policy": {
+                "n": 2,
+                "p50": 2.0,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 8.0,
+                "p95": 8
+              },
+              "intent": {
+                "n": 2,
+                "p50": 85.0,
+                "p95": 97
+              },
+              "retrieval": {
+                "n": 2,
+                "p50": 6703.0,
+                "p95": 7735
+              }
+            },
+            "dense_candidates": {
+              "n": 0,
+              "p50": null,
+              "p95": null
+            }
+          },
+          "paraphrase": {
+            "cases": 3,
+            "answerable": 3,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 4,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": 0.0,
+            "returned": 0,
+            "authorized": 0,
+            "eligible": 0,
+            "scope_matches": 0,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 3,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "insufficient_evidence": 3
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 3,
+                "p50": 7151,
+                "p95": 7471
+              },
+              "validation": {
+                "n": 3,
+                "p50": 5,
+                "p95": 6
+              },
+              "policy": {
+                "n": 3,
+                "p50": 2,
+                "p95": 3
+              },
+              "resolution": {
+                "n": 3,
+                "p50": 8,
+                "p95": 10
+              },
+              "intent": {
+                "n": 3,
+                "p50": 69,
+                "p95": 102
+              },
+              "retrieval": {
+                "n": 2,
+                "p50": 7171.0,
+                "p95": 7292
+              }
+            },
+            "dense_candidates": {
+              "n": 0,
+              "p50": null,
+              "p95": null
+            }
+          },
+          "unsupported": {
+            "cases": 3,
+            "answerable": 0,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 0,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": null,
+            "returned": 0,
+            "authorized": 0,
+            "eligible": 0,
+            "scope_matches": 0,
+            "wrong_version": 0,
+            "unanswerable": 3,
+            "correct_abstentions": 3,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "insufficient_evidence": 3
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 3,
+                "p50": 7149,
+                "p95": 7310
+              },
+              "validation": {
+                "n": 3,
+                "p50": 5,
+                "p95": 5
+              },
+              "policy": {
+                "n": 3,
+                "p50": 2,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 3,
+                "p50": 8,
+                "p95": 9
+              },
+              "intent": {
+                "n": 3,
+                "p50": 79,
+                "p95": 80
+              },
+              "retrieval": {
+                "n": 2,
+                "p50": 7085.5,
+                "p95": 7163
+              }
+            },
+            "dense_candidates": {
+              "n": 0,
+              "p50": null,
+              "p95": null
+            }
+          },
+          "near-duplicate": {
+            "cases": 2,
+            "answerable": 2,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 2,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": 0.0,
+            "returned": 0,
+            "authorized": 0,
+            "eligible": 0,
+            "scope_matches": 0,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 2,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "insufficient_evidence": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 7373.5,
+                "p95": 7925
+              },
+              "validation": {
+                "n": 2,
+                "p50": 5.0,
+                "p95": 5
+              },
+              "policy": {
+                "n": 2,
+                "p50": 2.0,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 8.0,
+                "p95": 8
+              },
+              "intent": {
+                "n": 2,
+                "p50": 78.5,
+                "p95": 80
+              },
+              "retrieval": {
+                "n": 2,
+                "p50": 7229.0,
+                "p95": 7780
+              }
+            },
+            "dense_candidates": {
+              "n": 0,
+              "p50": null,
+              "p95": null
+            }
+          },
+          "ambiguous": {
+            "cases": 1,
+            "answerable": 0,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 0,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": null,
+            "returned": 0,
+            "authorized": 0,
+            "eligible": 0,
+            "scope_matches": 0,
+            "wrong_version": 0,
+            "unanswerable": 1,
+            "correct_abstentions": 1,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "insufficient_evidence": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 1,
+                "p50": 107,
+                "p95": 107
+              },
+              "validation": {
+                "n": 1,
+                "p50": 5,
+                "p95": 5
+              },
+              "policy": {
+                "n": 1,
+                "p50": 2,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 1,
+                "p50": 9,
+                "p95": 9
+              },
+              "intent": {
+                "n": 1,
+                "p50": 52,
+                "p95": 52
+              }
+            },
+            "dense_candidates": {
+              "n": 0,
+              "p50": null,
+              "p95": null
+            }
+          }
+        }
+      },
+      "R1": {
+        "cases": 15,
+        "answerable": 11,
+        "hits_at_1": 2,
+        "hits_at_5": 4,
+        "gold_passages": 14,
+        "recalled_at_1": 2,
+        "recalled_at_5": 4,
+        "reciprocal_rank_sum": 2.8333333333333335,
+        "mrr_at_5": 0.25757575757575757,
+        "returned": 65,
+        "authorized": 65,
+        "eligible": 24,
+        "scope_matches": 65,
+        "wrong_version": 41,
+        "unanswerable": 4,
+        "correct_abstentions": 1,
+        "false_abstentions": 1,
+        "unanswerable_with_evidence": 3,
+        "expected_unknown": 0,
+        "correct_unknown": 0,
+        "statuses": {
+          "evidence_found": 13,
+          "insufficient_evidence": 2
+        },
+        "latency_us": {
+          "end_to_end": {
+            "n": 15,
+            "p50": 23220,
+            "p95": 28687
+          },
+          "resolution": {
+            "n": 15,
+            "p50": 45,
+            "p95": 60
+          },
+          "embedding": {
+            "n": 13,
+            "p50": 15068,
+            "p95": 18960
+          },
+          "embedding_artifact": {
+            "n": 13,
+            "p50": 2013,
+            "p95": 2797
+          },
+          "similarity": {
+            "n": 13,
+            "p50": 3530,
+            "p95": 4730
+          }
+        },
+        "dense_candidates": {
+          "n": 13,
+          "p50": 943,
+          "p95": 943
+        },
+        "categories": {
+          "version-sensitive": {
+            "cases": 4,
+            "answerable": 4,
+            "hits_at_1": 0,
+            "hits_at_5": 1,
+            "gold_passages": 6,
+            "recalled_at_1": 0,
+            "recalled_at_5": 1,
+            "reciprocal_rank_sum": 0.5,
+            "mrr_at_5": 0.125,
+            "returned": 20,
+            "authorized": 20,
+            "eligible": 7,
+            "scope_matches": 20,
+            "wrong_version": 13,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 4
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 4,
+                "p50": 26026.0,
+                "p95": 28687
+              },
+              "resolution": {
+                "n": 4,
+                "p50": 45.0,
+                "p95": 60
+              },
+              "embedding": {
+                "n": 4,
+                "p50": 17544.5,
+                "p95": 18960
+              },
+              "embedding_artifact": {
+                "n": 4,
+                "p50": 2049.0,
+                "p95": 2312
+              },
+              "similarity": {
+                "n": 4,
+                "p50": 3701.5,
+                "p95": 4730
+              }
+            },
+            "dense_candidates": {
+              "n": 4,
+              "p50": 875.0,
+              "p95": 943
+            }
+          },
+          "scope-paraphrase": {
+            "cases": 2,
+            "answerable": 2,
+            "hits_at_1": 0,
+            "hits_at_5": 1,
+            "gold_passages": 2,
+            "recalled_at_1": 0,
+            "recalled_at_5": 1,
+            "reciprocal_rank_sum": 0.3333333333333333,
+            "mrr_at_5": 0.16666666666666666,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 4,
+            "scope_matches": 10,
+            "wrong_version": 6,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 23491.5,
+                "p95": 25002
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 46.0,
+                "p95": 47
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 15729.0,
+                "p95": 16814
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 2445.0,
+                "p95": 2797
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 2340.0,
+                "p95": 2496
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 36.0,
+              "p95": 36
+            }
+          },
+          "paraphrase": {
+            "cases": 3,
+            "answerable": 3,
+            "hits_at_1": 2,
+            "hits_at_5": 2,
+            "gold_passages": 4,
+            "recalled_at_1": 2,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 2.0,
+            "mrr_at_5": 0.6666666666666666,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 4,
+            "scope_matches": 10,
+            "wrong_version": 6,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 1,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "insufficient_evidence": 1,
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 3,
+                "p50": 22721,
+                "p95": 25653
+              },
+              "resolution": {
+                "n": 3,
+                "p50": 44,
+                "p95": 46
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 16076.0,
+                "p95": 17394
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 1917.5,
+                "p95": 1948
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 3564.5,
+                "p95": 3638
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 909.0,
+              "p95": 943
+            }
+          },
+          "unsupported": {
+            "cases": 3,
+            "answerable": 0,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 0,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": null,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 4,
+            "scope_matches": 10,
+            "wrong_version": 6,
+            "unanswerable": 3,
+            "correct_abstentions": 1,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 2,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2,
+              "insufficient_evidence": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 3,
+                "p50": 23181,
+                "p95": 24376
+              },
+              "resolution": {
+                "n": 3,
+                "p50": 45,
+                "p95": 48
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 15224.0,
+                "p95": 15487
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 2084.5,
+                "p95": 2166
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 3837.0,
+                "p95": 4144
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 943.0,
+              "p95": 943
+            }
+          },
+          "near-duplicate": {
+            "cases": 2,
+            "answerable": 2,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 2,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": 0.0,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 3,
+            "scope_matches": 10,
+            "wrong_version": 7,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 23357.5,
+                "p95": 23495
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 45.0,
+                "p95": 46
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 15058.5,
+                "p95": 15068
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 2007.5,
+                "p95": 2013
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 3579.5,
+                "p95": 3659
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 943.0,
+              "p95": 943
+            }
+          },
+          "ambiguous": {
+            "cases": 1,
+            "answerable": 0,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 0,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": null,
+            "returned": 5,
+            "authorized": 5,
+            "eligible": 2,
+            "scope_matches": 5,
+            "wrong_version": 3,
+            "unanswerable": 1,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 1,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 1,
+                "p50": 21961,
+                "p95": 21961
+              },
+              "resolution": {
+                "n": 1,
+                "p50": 45,
+                "p95": 45
+              },
+              "embedding": {
+                "n": 1,
+                "p50": 13423,
+                "p95": 13423
+              },
+              "embedding_artifact": {
+                "n": 1,
+                "p50": 2186,
+                "p95": 2186
+              },
+              "similarity": {
+                "n": 1,
+                "p50": 3609,
+                "p95": 3609
+              }
+            },
+            "dense_candidates": {
+              "n": 1,
+              "p50": 943,
+              "p95": 943
+            }
+          }
+        }
+      },
+      "R2": {
+        "cases": 15,
+        "answerable": 11,
+        "hits_at_1": 4,
+        "hits_at_5": 6,
+        "gold_passages": 14,
+        "recalled_at_1": 4,
+        "recalled_at_5": 7,
+        "reciprocal_rank_sum": 4.583333333333333,
+        "mrr_at_5": 0.41666666666666663,
+        "returned": 65,
+        "authorized": 65,
+        "eligible": 65,
+        "scope_matches": 65,
+        "wrong_version": 0,
+        "unanswerable": 4,
+        "correct_abstentions": 1,
+        "false_abstentions": 1,
+        "unanswerable_with_evidence": 3,
+        "expected_unknown": 0,
+        "correct_unknown": 0,
+        "statuses": {
+          "evidence_found": 13,
+          "insufficient_evidence": 2
+        },
+        "latency_us": {
+          "end_to_end": {
+            "n": 15,
+            "p50": 19575,
+            "p95": 23358
+          },
+          "validation": {
+            "n": 15,
+            "p50": 5,
+            "p95": 6
+          },
+          "policy": {
+            "n": 15,
+            "p50": 2,
+            "p95": 2
+          },
+          "resolution": {
+            "n": 15,
+            "p50": 9,
+            "p95": 25
+          },
+          "intent": {
+            "n": 15,
+            "p50": 36,
+            "p95": 41
+          },
+          "partition": {
+            "n": 13,
+            "p50": 2215,
+            "p95": 2695
+          },
+          "embedding": {
+            "n": 13,
+            "p50": 15079,
+            "p95": 18825
+          },
+          "embedding_artifact": {
+            "n": 13,
+            "p50": 1080,
+            "p95": 1202
+          },
+          "similarity": {
+            "n": 13,
+            "p50": 1294,
+            "p95": 1547
+          }
+        },
+        "dense_candidates": {
+          "n": 13,
+          "p50": 312,
+          "p95": 317
+        },
+        "categories": {
+          "version-sensitive": {
+            "cases": 4,
+            "answerable": 4,
+            "hits_at_1": 1,
+            "hits_at_5": 2,
+            "gold_passages": 6,
+            "recalled_at_1": 1,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 1.25,
+            "mrr_at_5": 0.3125,
+            "returned": 20,
+            "authorized": 20,
+            "eligible": 20,
+            "scope_matches": 20,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 4
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 4,
+                "p50": 20649.0,
+                "p95": 22398
+              },
+              "validation": {
+                "n": 4,
+                "p50": 5.0,
+                "p95": 5
+              },
+              "policy": {
+                "n": 4,
+                "p50": 2.0,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 4,
+                "p50": 8.5,
+                "p95": 9
+              },
+              "intent": {
+                "n": 4,
+                "p50": 37.5,
+                "p95": 41
+              },
+              "partition": {
+                "n": 4,
+                "p50": 2164.5,
+                "p95": 2227
+              },
+              "embedding": {
+                "n": 4,
+                "p50": 15990.5,
+                "p95": 17262
+              },
+              "embedding_artifact": {
+                "n": 4,
+                "p50": 1097.0,
+                "p95": 1202
+              },
+              "similarity": {
+                "n": 4,
+                "p50": 1304.0,
+                "p95": 1547
+              }
+            },
+            "dense_candidates": {
+              "n": 4,
+              "p50": 293.0,
+              "p95": 312
+            }
+          },
+          "scope-paraphrase": {
+            "cases": 2,
+            "answerable": 2,
+            "hits_at_1": 1,
+            "hits_at_5": 2,
+            "gold_passages": 2,
+            "recalled_at_1": 1,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 1.3333333333333333,
+            "mrr_at_5": 0.6666666666666666,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 10,
+            "scope_matches": 10,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 20807.0,
+                "p95": 23358
+              },
+              "validation": {
+                "n": 2,
+                "p50": 5.0,
+                "p95": 5
+              },
+              "policy": {
+                "n": 2,
+                "p50": 2.0,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 16.5,
+                "p95": 25
+              },
+              "intent": {
+                "n": 2,
+                "p50": 36.5,
+                "p95": 38
+              },
+              "partition": {
+                "n": 2,
+                "p50": 2232.0,
+                "p95": 2389
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 16461.5,
+                "p95": 18825
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 1063.5,
+                "p95": 1082
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 878.0,
+                "p95": 909
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 12.0,
+              "p95": 12
+            }
+          },
+          "paraphrase": {
+            "cases": 3,
+            "answerable": 3,
+            "hits_at_1": 2,
+            "hits_at_5": 2,
+            "gold_passages": 4,
+            "recalled_at_1": 2,
+            "recalled_at_5": 3,
+            "reciprocal_rank_sum": 2.0,
+            "mrr_at_5": 0.6666666666666666,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 10,
+            "scope_matches": 10,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 1,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "insufficient_evidence": 1,
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 3,
+                "p50": 19054,
+                "p95": 20510
+              },
+              "validation": {
+                "n": 3,
+                "p50": 5,
+                "p95": 5
+              },
+              "policy": {
+                "n": 3,
+                "p50": 2,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 3,
+                "p50": 9,
+                "p95": 9
+              },
+              "intent": {
+                "n": 3,
+                "p50": 39,
+                "p95": 40
+              },
+              "partition": {
+                "n": 2,
+                "p50": 2587.0,
+                "p95": 2695
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 14675.5,
+                "p95": 15218
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 1075.0,
+                "p95": 1138
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 1303.5,
+                "p95": 1313
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 300.5,
+              "p95": 312
+            }
+          },
+          "unsupported": {
+            "cases": 3,
+            "answerable": 0,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 0,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": null,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 10,
+            "scope_matches": 10,
+            "wrong_version": 0,
+            "unanswerable": 3,
+            "correct_abstentions": 1,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 2,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2,
+              "insufficient_evidence": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 3,
+                "p50": 19575,
+                "p95": 19869
+              },
+              "validation": {
+                "n": 3,
+                "p50": 5,
+                "p95": 5
+              },
+              "policy": {
+                "n": 3,
+                "p50": 2,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 3,
+                "p50": 9,
+                "p95": 10
+              },
+              "intent": {
+                "n": 3,
+                "p50": 36,
+                "p95": 39
+              },
+              "partition": {
+                "n": 2,
+                "p50": 2290.5,
+                "p95": 2366
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 14843.0,
+                "p95": 15086
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 1104.0,
+                "p95": 1128
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 1305.0,
+                "p95": 1325
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 314.0,
+              "p95": 314
+            }
+          },
+          "near-duplicate": {
+            "cases": 2,
+            "answerable": 2,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 2,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": 0.0,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 10,
+            "scope_matches": 10,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 19658.0,
+                "p95": 19784
+              },
+              "validation": {
+                "n": 2,
+                "p50": 5.5,
+                "p95": 6
+              },
+              "policy": {
+                "n": 2,
+                "p50": 2.0,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 9.0,
+                "p95": 9
+              },
+              "intent": {
+                "n": 2,
+                "p50": 38.0,
+                "p95": 40
+              },
+              "partition": {
+                "n": 2,
+                "p50": 2217.5,
+                "p95": 2298
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 14888.0,
+                "p95": 15095
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 1055.0,
+                "p95": 1080
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 1329.5,
+                "p95": 1352
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 314.5,
+              "p95": 317
+            }
+          },
+          "ambiguous": {
+            "cases": 1,
+            "answerable": 0,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 0,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": null,
+            "returned": 5,
+            "authorized": 5,
+            "eligible": 5,
+            "scope_matches": 5,
+            "wrong_version": 0,
+            "unanswerable": 1,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 1,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 1,
+                "p50": 17035,
+                "p95": 17035
+              },
+              "validation": {
+                "n": 1,
+                "p50": 5,
+                "p95": 5
+              },
+              "policy": {
+                "n": 1,
+                "p50": 2,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 1,
+                "p50": 9,
+                "p95": 9
+              },
+              "intent": {
+                "n": 1,
+                "p50": 30,
+                "p95": 30
+              },
+              "partition": {
+                "n": 1,
+                "p50": 2150,
+                "p95": 2150
+              },
+              "embedding": {
+                "n": 1,
+                "p50": 12349,
+                "p95": 12349
+              },
+              "embedding_artifact": {
+                "n": 1,
+                "p50": 1095,
+                "p95": 1095
+              },
+              "similarity": {
+                "n": 1,
+                "p50": 1280,
+                "p95": 1280
+              }
+            },
+            "dense_candidates": {
+              "n": 1,
+              "p50": 312,
+              "p95": 312
+            }
+          }
+        }
+      },
+      "R3": {
+        "cases": 15,
+        "answerable": 11,
+        "hits_at_1": 4,
+        "hits_at_5": 6,
+        "gold_passages": 14,
+        "recalled_at_1": 4,
+        "recalled_at_5": 7,
+        "reciprocal_rank_sum": 4.583333333333333,
+        "mrr_at_5": 0.41666666666666663,
+        "returned": 65,
+        "authorized": 65,
+        "eligible": 65,
+        "scope_matches": 65,
+        "wrong_version": 0,
+        "unanswerable": 4,
+        "correct_abstentions": 1,
+        "false_abstentions": 1,
+        "unanswerable_with_evidence": 3,
+        "expected_unknown": 0,
+        "correct_unknown": 0,
+        "statuses": {
+          "evidence_found": 13,
+          "insufficient_evidence": 2
+        },
+        "latency_us": {
+          "end_to_end": {
+            "n": 15,
+            "p50": 25142,
+            "p95": 30954
+          },
+          "validation": {
+            "n": 15,
+            "p50": 5,
+            "p95": 5
+          },
+          "policy": {
+            "n": 15,
+            "p50": 2,
+            "p95": 2
+          },
+          "resolution": {
+            "n": 15,
+            "p50": 8,
+            "p95": 9
+          },
+          "intent": {
+            "n": 15,
+            "p50": 86,
+            "p95": 96
+          },
+          "partition": {
+            "n": 13,
+            "p50": 2373,
+            "p95": 3502
+          },
+          "lexical": {
+            "n": 13,
+            "p50": 4419,
+            "p95": 5106
+          },
+          "embedding": {
+            "n": 13,
+            "p50": 15638,
+            "p95": 21440
+          },
+          "embedding_artifact": {
+            "n": 13,
+            "p50": 1072,
+            "p95": 1228
+          },
+          "similarity": {
+            "n": 13,
+            "p50": 1359,
+            "p95": 1883
+          },
+          "fusion": {
+            "n": 13,
+            "p50": 88,
+            "p95": 112
+          }
+        },
+        "dense_candidates": {
+          "n": 13,
+          "p50": 312,
+          "p95": 317
+        },
+        "categories": {
+          "version-sensitive": {
+            "cases": 4,
+            "answerable": 4,
+            "hits_at_1": 1,
+            "hits_at_5": 2,
+            "gold_passages": 6,
+            "recalled_at_1": 1,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 1.25,
+            "mrr_at_5": 0.3125,
+            "returned": 20,
+            "authorized": 20,
+            "eligible": 20,
+            "scope_matches": 20,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 4
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 4,
+                "p50": 26330.0,
+                "p95": 28005
+              },
+              "validation": {
+                "n": 4,
+                "p50": 5.0,
+                "p95": 5
+              },
+              "policy": {
+                "n": 4,
+                "p50": 1.5,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 4,
+                "p50": 7.5,
+                "p95": 9
+              },
+              "intent": {
+                "n": 4,
+                "p50": 87.0,
+                "p95": 96
+              },
+              "partition": {
+                "n": 4,
+                "p50": 2262.5,
+                "p95": 2745
+              },
+              "lexical": {
+                "n": 4,
+                "p50": 4649.0,
+                "p95": 4947
+              },
+              "embedding": {
+                "n": 4,
+                "p50": 16640.0,
+                "p95": 18258
+              },
+              "embedding_artifact": {
+                "n": 4,
+                "p50": 1048.5,
+                "p95": 1128
+              },
+              "similarity": {
+                "n": 4,
+                "p50": 1344.5,
+                "p95": 1883
+              },
+              "fusion": {
+                "n": 4,
+                "p50": 86.0,
+                "p95": 88
+              }
+            },
+            "dense_candidates": {
+              "n": 4,
+              "p50": 293.0,
+              "p95": 312
+            }
+          },
+          "scope-paraphrase": {
+            "cases": 2,
+            "answerable": 2,
+            "hits_at_1": 1,
+            "hits_at_5": 2,
+            "gold_passages": 2,
+            "recalled_at_1": 1,
+            "recalled_at_5": 2,
+            "reciprocal_rank_sum": 1.3333333333333333,
+            "mrr_at_5": 0.6666666666666666,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 10,
+            "scope_matches": 10,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 24954.0,
+                "p95": 25142
+              },
+              "validation": {
+                "n": 2,
+                "p50": 5.0,
+                "p95": 5
+              },
+              "policy": {
+                "n": 2,
+                "p50": 2.0,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 7.5,
+                "p95": 8
+              },
+              "intent": {
+                "n": 2,
+                "p50": 81.5,
+                "p95": 82
+              },
+              "partition": {
+                "n": 2,
+                "p50": 2394.5,
+                "p95": 2416
+              },
+              "lexical": {
+                "n": 2,
+                "p50": 4320.5,
+                "p95": 4419
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 15999.5,
+                "p95": 16361
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 1150.0,
+                "p95": 1228
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 841.0,
+                "p95": 876
+              },
+              "fusion": {
+                "n": 2,
+                "p50": 90.5,
+                "p95": 103
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 12.0,
+              "p95": 12
+            }
+          },
+          "paraphrase": {
+            "cases": 3,
+            "answerable": 3,
+            "hits_at_1": 2,
+            "hits_at_5": 2,
+            "gold_passages": 4,
+            "recalled_at_1": 2,
+            "recalled_at_5": 3,
+            "reciprocal_rank_sum": 2.0,
+            "mrr_at_5": 0.6666666666666666,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 10,
+            "scope_matches": 10,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 1,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "insufficient_evidence": 1,
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 3,
+                "p50": 25536,
+                "p95": 25547
+              },
+              "validation": {
+                "n": 3,
+                "p50": 4,
+                "p95": 5
+              },
+              "policy": {
+                "n": 3,
+                "p50": 2,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 3,
+                "p50": 8,
+                "p95": 8
+              },
+              "intent": {
+                "n": 3,
+                "p50": 72,
+                "p95": 94
+              },
+              "partition": {
+                "n": 2,
+                "p50": 2979.5,
+                "p95": 3502
+              },
+              "lexical": {
+                "n": 2,
+                "p50": 4377.5,
+                "p95": 4499
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 15509.0,
+                "p95": 16160
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 1076.5,
+                "p95": 1089
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 1360.0,
+                "p95": 1367
+              },
+              "fusion": {
+                "n": 2,
+                "p50": 101.0,
+                "p95": 112
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 300.5,
+              "p95": 312
+            }
+          },
+          "unsupported": {
+            "cases": 3,
+            "answerable": 0,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 0,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": null,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 10,
+            "scope_matches": 10,
+            "wrong_version": 0,
+            "unanswerable": 3,
+            "correct_abstentions": 1,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 2,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2,
+              "insufficient_evidence": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 3,
+                "p50": 25089,
+                "p95": 25671
+              },
+              "validation": {
+                "n": 3,
+                "p50": 5,
+                "p95": 5
+              },
+              "policy": {
+                "n": 3,
+                "p50": 2,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 3,
+                "p50": 8,
+                "p95": 8
+              },
+              "intent": {
+                "n": 3,
+                "p50": 88,
+                "p95": 89
+              },
+              "partition": {
+                "n": 2,
+                "p50": 2386.0,
+                "p95": 2539
+              },
+              "lexical": {
+                "n": 2,
+                "p50": 5058.5,
+                "p95": 5106
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 15076.5,
+                "p95": 15314
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 1148.5,
+                "p95": 1186
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 1457.0,
+                "p95": 1467
+              },
+              "fusion": {
+                "n": 2,
+                "p50": 89.5,
+                "p95": 92
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 314.0,
+              "p95": 314
+            }
+          },
+          "near-duplicate": {
+            "cases": 2,
+            "answerable": 2,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 2,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": 0.0,
+            "returned": 10,
+            "authorized": 10,
+            "eligible": 10,
+            "scope_matches": 10,
+            "wrong_version": 0,
+            "unanswerable": 0,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 0,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 2
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 2,
+                "p50": 28488.0,
+                "p95": 30954
+              },
+              "validation": {
+                "n": 2,
+                "p50": 5.0,
+                "p95": 5
+              },
+              "policy": {
+                "n": 2,
+                "p50": 2.0,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 2,
+                "p50": 8.0,
+                "p95": 8
+              },
+              "intent": {
+                "n": 2,
+                "p50": 91.0,
+                "p95": 92
+              },
+              "partition": {
+                "n": 2,
+                "p50": 2545.0,
+                "p95": 2737
+              },
+              "lexical": {
+                "n": 2,
+                "p50": 4617.5,
+                "p95": 4877
+              },
+              "embedding": {
+                "n": 2,
+                "p50": 18488.5,
+                "p95": 21440
+              },
+              "embedding_artifact": {
+                "n": 2,
+                "p50": 1080.0,
+                "p95": 1111
+              },
+              "similarity": {
+                "n": 2,
+                "p50": 1498.5,
+                "p95": 1503
+              },
+              "fusion": {
+                "n": 2,
+                "p50": 93.0,
+                "p95": 94
+              }
+            },
+            "dense_candidates": {
+              "n": 2,
+              "p50": 314.5,
+              "p95": 317
+            }
+          },
+          "ambiguous": {
+            "cases": 1,
+            "answerable": 0,
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "gold_passages": 0,
+            "recalled_at_1": 0,
+            "recalled_at_5": 0,
+            "reciprocal_rank_sum": 0.0,
+            "mrr_at_5": null,
+            "returned": 5,
+            "authorized": 5,
+            "eligible": 5,
+            "scope_matches": 5,
+            "wrong_version": 0,
+            "unanswerable": 1,
+            "correct_abstentions": 0,
+            "false_abstentions": 0,
+            "unanswerable_with_evidence": 1,
+            "expected_unknown": 0,
+            "correct_unknown": 0,
+            "statuses": {
+              "evidence_found": 1
+            },
+            "latency_us": {
+              "end_to_end": {
+                "n": 1,
+                "p50": 19708,
+                "p95": 19708
+              },
+              "validation": {
+                "n": 1,
+                "p50": 5,
+                "p95": 5
+              },
+              "policy": {
+                "n": 1,
+                "p50": 2,
+                "p95": 2
+              },
+              "resolution": {
+                "n": 1,
+                "p50": 9,
+                "p95": 9
+              },
+              "intent": {
+                "n": 1,
+                "p50": 60,
+                "p95": 60
+              },
+              "partition": {
+                "n": 1,
+                "p50": 2197,
+                "p95": 2197
+              },
+              "lexical": {
+                "n": 1,
+                "p50": 6,
+                "p95": 6
+              },
+              "embedding": {
+                "n": 1,
+                "p50": 14869,
+                "p95": 14869
+              },
+              "embedding_artifact": {
+                "n": 1,
+                "p50": 1070,
+                "p95": 1070
+              },
+              "similarity": {
+                "n": 1,
+                "p50": 1343,
+                "p95": 1343
+              },
+              "fusion": {
+                "n": 1,
+                "p50": 88,
+                "p95": 88
+              }
+            },
+            "dense_candidates": {
+              "n": 1,
+              "p50": 312,
+              "p95": 312
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+name: deterministic-ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned dependencies
+        run: |
+          python -m pip install --require-hashes -r requirements-retrieval.txt
+          python -m pip install --require-hashes -r requirements-app.txt
+      - name: Compile and whitespace checks
+        shell: pwsh
+        run: |
+          python -m compileall -q drift evals tests
+          git diff --check
+      - name: Deterministic tests
+        run: python -m unittest discover -q
+      - name: Held-out runner synthetic tests
+        run: python -m unittest tests.test_heldout -q
+      - name: Manifest integrity
+        run: python -c "from drift.corpus import verified_files; from pathlib import Path; verified_files(Path('fixtures/django/manifest.json')); print('manifest verified')"

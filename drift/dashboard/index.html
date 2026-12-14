@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DRIFT | Django intelligence</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script defer src="/assets/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to workspace</a>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Workspace navigation">
+      <a class="brand" href="#evidence"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>DRIFT<small>DJANGO INTELLIGENCE</small></span></a>
+      <nav aria-label="Primary">
+        <span class="nav-label">WORKSPACE</span>
+        <a href="#evidence" data-page="evidence" aria-current="page"><span aria-hidden="true">⌕</span> Evidence Search</a>
+        <a href="#answers" data-page="answers"><span aria-hidden="true">◇</span> Verified Answers</a>
+        <a href="#compare" data-page="compare"><span aria-hidden="true">⇄</span> Version Comparison</a>
+        <span class="nav-label lab-label">EVALUATION</span>
+        <a href="#lab" data-page="lab"><span aria-hidden="true">▥</span> RAG Engineering Lab</a>
+      </nav>
+      <div class="sidebar-footer">
+        <p class="nav-label">DJANGO SNAPSHOTS</p>
+        <div class="snapshots" id="snapshot-tags" aria-label="Available snapshots"></div>
+        <div class="local"><span class="dot"></span> Local workspace</div>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar"><div class="crumb"><span>Workspace</span><span aria-hidden="true">/</span><strong id="crumb-current">Evidence Search</strong></div><span class="system-status" id="system-status" role="status"><span class="dot"></span> Checking index</span></header>
+      <main id="main">
+        <section id="evidence" data-screen aria-labelledby="evidence-title">
+          <header class="page-head">
+            <div class="page-accent">RETRIEVAL WORKSPACE</div>
+            <h1 id="evidence-title">Evidence Search</h1>
+            <p>Find relevant Django passages from an exact release and inspect their sources.</p>
+          </header>
+          <form class="panel search-panel" id="evidence-form">
+            <div class="query-row"><div class="field"><label for="evidence-question">Technical question</label><input id="evidence-question" name="question" required maxlength="512" value="What is the default for USE_TZ?"></div><button class="primary" type="submit">Search evidence <span aria-hidden="true">↗</span></button></div>
+            <div class="form-controls"><div class="field compact"><label for="evidence-version">Django release</label><input id="evidence-version" name="version" list="release-options" maxlength="64" value="5.0.0"></div><div class="field compact"><label for="retrieval">Retrieval method</label><select id="retrieval" name="retrieval"><option value="lexical">BM25</option><option value="dense">Dense cosine</option><option value="hybrid">Hybrid RRF</option></select></div><div class="examples" aria-label="Example evidence questions"><button type="button" class="chip" data-example="evidence" data-question="What is the default for STORAGES?" data-version="5.2.0">STORAGES default</button><button type="button" class="chip" data-example="evidence" data-question="When was DEFAULT_FILE_STORAGE removed?" data-version="5.2.0">Storage removal</button></div></div>
+          </form>
+          <div class="results-layout" id="evidence-results" aria-live="polite">
+            <div class="result-main"><div class="result-head"><h2>Ranked evidence</h2><span class="result-count" id="evidence-count"></span></div><div id="evidence-list"></div></div>
+            <aside class="result-aside" id="evidence-inspector" aria-label="Evidence request details"></aside>
+          </div>
+        </section>
+
+        <section id="answers" data-screen aria-labelledby="answers-title" hidden>
+          <header class="page-head">
+            <div class="page-accent">STRUCTURED ANSWERING</div>
+            <h1 id="answers-title">Verified Answers</h1>
+            <p>Resolve exact setting values and release events with deterministic evidence checks.</p>
+          </header>
+          <form class="panel search-panel" id="answers-form">
+            <div class="query-row"><div class="field"><label for="answers-question">Technical question</label><input id="answers-question" name="question" required maxlength="512" value="What is the default for USE_TZ?"></div><button class="primary" type="submit">Verify answer <span aria-hidden="true">↗</span></button></div>
+            <div class="form-controls"><div class="field compact"><label for="answers-version">Django release</label><input id="answers-version" name="version" list="release-options" maxlength="64" value="4.2.0"></div><div class="examples" aria-label="Example answer questions"><button type="button" class="chip" data-example="answers" data-question="What does the generated project template set USE_TZ to?" data-version="4.2.0">Generated template</button><button type="button" class="chip" data-example="answers" data-question="When was DEFAULT_FILE_STORAGE removed?" data-version="5.2.0">Removed setting</button><button type="button" class="chip" data-example="answers" data-question="Does InMemoryStorage persist files?" data-version="5.2.0">Abstention example</button></div></div>
+            <p class="mode-note"><span class="dot"></span> G3 deterministic verification · Free-form LLM answers disabled</p>
+          </form>
+          <div class="results-layout" id="answers-results" aria-live="polite">
+            <div class="result-main" id="answers-list"></div><aside class="result-aside" id="answers-inspector" aria-label="Verification details"></aside>
+          </div>
+        </section>
+
+        <section id="compare" data-screen aria-labelledby="compare-title" hidden>
+          <header class="page-head">
+            <div class="page-accent">RELEASE INTELLIGENCE</div>
+            <h1 id="compare-title">Version Comparison</h1>
+            <p>Track changes across pinned releases or compare a framework default with its project template.</p>
+          </header>
+          <form class="panel search-panel" id="compare-form">
+            <div class="comparison-fields"><div class="field"><label for="subject">Setting or capability</label><input id="subject" name="subject" value="USE_TZ" maxlength="128" required></div><div class="field"><label for="compare-kind">Comparison type</label><select id="compare-kind" name="kind"><option value="default">Framework defaults</option><option value="template">Project templates</option><option value="capability">Capability availability</option><option value="same">Framework vs template</option></select></div><div class="field"><label id="from-label" for="compare-from">From release</label><input id="compare-from" name="from" list="release-options" value="4.2.0" maxlength="64"></div><div class="field" id="compare-to-field"><label for="compare-to">To release</label><input id="compare-to" name="to" list="release-options" value="5.0.0" maxlength="64"></div></div>
+            <div class="comparison-actions"><div class="examples" aria-label="Example comparisons"><button type="button" class="chip" data-comparison="STORAGES" data-kind="default" data-from="4.2.0" data-to="5.2.0">Unchanged storage</button><button type="button" class="chip" data-comparison="DEFAULT_FILE_STORAGE" data-kind="default" data-from="5.0.0" data-to="5.2.0">Removed setting</button><button type="button" class="chip" data-comparison="CompositePrimaryKey" data-kind="capability" data-from="5.0.0" data-to="5.2.0">Introduced capability</button></div><button class="primary" type="submit">Compare sources <span aria-hidden="true">↗</span></button></div>
+          </form>
+          <div id="compare-results" class="comparison-results" aria-live="polite"></div>
+        </section>
+
+        <section id="lab" data-screen aria-labelledby="lab-title" hidden>
+          <header class="page-head">
+            <div class="page-accent">DEVELOPMENT EVALUATION</div>
+            <h1 id="lab-title">RAG Engineering Lab</h1>
+            <p>Inspect recorded experiments, their evidence, and the failures behind the current serving decision.</p>
+          </header>
+          <div class="archive-banner"><span class="dot"></span><strong>Archived results</strong><span>Development datasets · Provisional semantic grades · Live LLM inference disabled</span></div>
+          <div class="lab-tabs" aria-label="Lab views"><button type="button" data-lab="generation" aria-pressed="true">Answer quality</button><button type="button" data-lab="retrieval" aria-pressed="false">Retrieval ablations</button><button type="button" data-lab="examples" aria-pressed="false">Outputs &amp; resources</button></div>
+          <div id="lab-content" aria-live="polite"></div>
+        </section>
+        <datalist id="release-options"><option value="4.2.0"></option><option value="5.0.0"></option><option value="5.2.0"></option><option value="latest"></option></datalist>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,120 @@
+{
+  "groups": {
+    "fixed/seed": {
+      "opportunities": 17,
+      "preflight": {
+        "eligible": 12,
+        "local_only_question": 4,
+        "unresolved_release": 1
+      },
+      "outcomes": {
+        "not_executed": 12,
+        "excluded": 4,
+        "unknown_version": 1
+      },
+      "attempts": 0,
+      "deterministic_rejections": {},
+      "call_seconds": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      },
+      "transport_outcomes": {},
+      "unreviewed_candidates_beyond_g3": [],
+      "usage_samples": 0,
+      "usage_totals": {},
+      "historical_current_matrix": {
+        "G3_covered": 12,
+        "Qwen_G1_proposals": 14
+      }
+    },
+    "fixed/extension": {
+      "opportunities": 11,
+      "preflight": {
+        "eligible": 9,
+        "unresolved_release": 1,
+        "insufficient_comparison_evidence": 1
+      },
+      "outcomes": {
+        "not_executed": 9,
+        "unknown_version": 1,
+        "insufficient_evidence": 1
+      },
+      "attempts": 0,
+      "deterministic_rejections": {},
+      "call_seconds": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      },
+      "transport_outcomes": {},
+      "unreviewed_candidates_beyond_g3": [],
+      "usage_samples": 0,
+      "usage_totals": {},
+      "historical_current_matrix": {
+        "G3_covered": 8,
+        "Qwen_G1_proposals": 7
+      }
+    },
+    "bm25/seed": {
+      "opportunities": 17,
+      "preflight": {
+        "eligible": 11,
+        "no_eligible_context": 1,
+        "local_only_question": 4,
+        "unresolved_release": 1
+      },
+      "outcomes": {
+        "not_executed": 11,
+        "insufficient_evidence": 1,
+        "excluded": 4,
+        "unknown_version": 1
+      },
+      "attempts": 0,
+      "deterministic_rejections": {},
+      "call_seconds": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      },
+      "transport_outcomes": {},
+      "unreviewed_candidates_beyond_g3": [],
+      "usage_samples": 0,
+      "usage_totals": {},
+      "historical_current_matrix": {
+        "G3_covered": 11,
+        "Qwen_G1_proposals": 6
+      }
+    },
+    "bm25/extension": {
+      "opportunities": 11,
+      "preflight": {
+        "eligible": 8,
+        "unresolved_release": 1,
+        "insufficient_comparison_evidence": 1,
+        "no_eligible_context": 1
+      },
+      "outcomes": {
+        "not_executed": 8,
+        "unknown_version": 1,
+        "insufficient_evidence": 2
+      },
+      "attempts": 0,
+      "deterministic_rejections": {},
+      "call_seconds": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      },
+      "transport_outcomes": {},
+      "unreviewed_candidates_beyond_g3": [],
+      "usage_samples": 0,
+      "usage_totals": {},
+      "historical_current_matrix": {
+        "G3_covered": 8,
+        "Qwen_G1_proposals": 6
+      }
+    }
+  },
+  "semantic_grade_status": "unmeasured"
+}

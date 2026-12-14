@@ -1,0 +1,15 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "mode": "dry_run",
+  "local_spend_inr": 0,
+  "quota": null,
+  "account_plan": "unverified",
+  "calls_before": 0,
+  "calls_after": 0,
+  "candidate_calls": 0,
+  "source_pins": {
+    "evals/dev.jsonl": "cfddc46c2c305471d49a2379d3b6bf9fa369388cf3ca1aa8535932fba9088122",
+    "evals/generation-extension.dev.jsonl": "1f3cb78ec6ef7ae49c523447d0abae8f88d1b04564251d255870d4095ac6759c",
+    "fixtures/django/manifest.json": "e169501ef2226867a3ac13ead8139c2cc2c14bb3b4e695c21f8249d59138612a"
+  }
+}

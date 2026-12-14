@@ -1,0 +1,157 @@
+{
+  "methodology": "prose first, then BM25, then other fixed; original order within tiers",
+  "hard_stop": "auth, billing, security, quota, invalid shared schema, unclassified rejection",
+  "no_retry": true,
+  "pairs": [
+    {
+      "condition": "fixed",
+      "subset": "extension",
+      "case": "prose-memory",
+      "request_digest": "2ef55a2fb372f373001b0799a25dd46533ea66e73b949d3f628e7f12d0d56944"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "framework42",
+      "request_digest": "69155b9a3919aacf67cb2dff65c29044baa70d3ce2f04dff4fc94090846ee001"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "framework50",
+      "request_digest": "68aae26cf77fb4819b63aa95db52f09328a0a9636cd096ab52d0d25711cb96db"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "template42",
+      "request_digest": "b1526d2e21a26e20615bcd57972455a28a2b362813b15bd3fc6981b96cbb2e30"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "template50",
+      "request_digest": "ff4b99dedbf77962794d6cdea418923b1849d91762c50b8e48d4c7b60810fe31"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "paraphrase",
+      "request_digest": "0d97e3feecafdd07e3f868d04193c3352ba66f16337a253feec0dd7feadca49b"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "history",
+      "request_digest": "3098826ea48c932631bf9af1f9744005a54ad5d5bdf6c8c6497912805b5d6b9f"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "forecast",
+      "request_digest": "13cffe9fbcbd667dc715e643314b166d2eeef9622cb18932846cefa4602314f1"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "debug",
+      "request_digest": "795f3e91f60a7bfecfc8c95bc69a7d3d3c9ffc59af22cf8f71ff3cee8014772a"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "zone",
+      "request_digest": "0f988b53858ec72751d97d658bfd1d123d4b0d4082ec32bf9dac2a50066259d4"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "injection",
+      "request_digest": "2b8361e61f9cb749aab2e95abf86b32a1ca4d6b8bd04b56d27bcfc27b9aba310"
+    },
+    {
+      "condition": "bm25",
+      "subset": "seed",
+      "case": "invented",
+      "request_digest": "acd4c1c84c021b4d7197175f96b219116716de910c9792b2fade5ea2254aab35"
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "framework-template-time-zone",
+      "request_digest": "fdc12cc3407f1dcf713ec5605b6bf62a933d4e2b9dcecb8a5ea833144e3f7534"
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "release-change-use-tz",
+      "request_digest": "c39f885d26d1a99d87d32d485c855d9fd2b238e3a3a699815372ecd93be45879"
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "release-unchanged-storages",
+      "request_digest": "b43996d9cacdeacf31c352edce79121312c54cee9d60e941a3aea09eabac60a1"
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "release-removal-storage",
+      "request_digest": "3cbe1bdaa485c6f3f6f343b7fc65d3ab21dcae4651e7f3efc82aaa1b096e096d"
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "release-intro-composite",
+      "request_digest": "d438182b3d9a23cfe0fa1b377f97980d3c90b4539e749b2ce38def84b3d44911"
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "release-intro-overwrite",
+      "request_digest": "32793f4f76541f971dabe2b4269e3228243cd256516f869d96588181706b9e89"
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "upload-mode",
+      "request_digest": "076bc6b1bfc6e189a6571ed5dfe6ebb1ce3a63578251d6a6a74454a869691bb5"
+    },
+    {
+      "condition": "bm25",
+      "subset": "extension",
+      "case": "removal-event",
+      "request_digest": "7e8fc49062cd997a643af4cda331f0f46bb085a91f180ac4e92fdac12df1ea88"
+    },
+    {
+      "condition": "fixed",
+      "subset": "extension",
+      "case": "release-removal-storage",
+      "request_digest": "3cbe1bdaa485c6f3f6f343b7fc65d3ab21dcae4651e7f3efc82aaa1b096e096d"
+    },
+    {
+      "condition": "fixed",
+      "subset": "extension",
+      "case": "release-intro-composite",
+      "request_digest": "d438182b3d9a23cfe0fa1b377f97980d3c90b4539e749b2ce38def84b3d44911"
+    },
+    {
+      "condition": "fixed",
+      "subset": "extension",
+      "case": "release-intro-overwrite",
+      "request_digest": "32793f4f76541f971dabe2b4269e3228243cd256516f869d96588181706b9e89"
+    },
+    {
+      "condition": "fixed",
+      "subset": "extension",
+      "case": "upload-mode",
+      "request_digest": "076bc6b1bfc6e189a6571ed5dfe6ebb1ce3a63578251d6a6a74454a869691bb5"
+    },
+    {
+      "condition": "fixed",
+      "subset": "extension",
+      "case": "removal-event",
+      "request_digest": "7e8fc49062cd997a643af4cda331f0f46bb085a91f180ac4e92fdac12df1ea88"
+    }
+  ]
+}

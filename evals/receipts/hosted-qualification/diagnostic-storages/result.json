@@ -1,0 +1,98 @@
+{
+  "original_provider_request_id": "req_01m9tfa5stezjs6njd9s25gvbz",
+  "original_request_id_source": "operator_console",
+  "original_status": 400,
+  "condition": "fixed",
+  "subset": "extension",
+  "case": "release-unchanged-storages",
+  "request_digest": "649c49164380850f5f52f03658cadfcee7a2ddebb29564577086706d19959443",
+  "serialized_request_bytes": 3751,
+  "ledger_before": 15,
+  "budget_cap": 60,
+  "original_files_sha256": {
+    "matched-comparison.json": "7966dbb8d1ffae378519f297039b75918adbc895ab3db7a98524fe39698d2368",
+    "outputs.jsonl": "d35e6436b5e88b4f807daef9baa9622fcfc03b2d7d7e1c8572ec723fb4f3de97",
+    "preflight.json": "1df7024a019a7722b642a76c26d81d38be099a00ed023d7cd838f7afe396d83e",
+    "prose-grades.jsonl": "bee1fb926a675fd4fe1088e426ada690f995962824d7df9490f54295146b1405",
+    "provenance-audit.json": "6871707f073ce7627de749d335dda4d2c06294b870872db582ee5ccb997d0765",
+    "run.json": "9344670591efc02226d49d1f8ae1c98dd3437183b6a62e27568cde220ca3e05a",
+    "summary.json": "ecca9792b5114eecfe7a944b08b267d56aae0c1013b1ef5491ed4bf64fb58f62",
+    "transport-summary.json": "57a581a5664f28d437c93d83bbcd54efbc3daf01a454bcb4a0020a0c71848b82"
+  },
+  "raw": "{\n  \"claims\": [\n    {\n      \"id\": \"E1\",\n      \"text\": \"The default STORAGES dictionary is the same in Django 4.2.0 and Django 5.2.0.\",\n      \"quote\": \"Default::\\n\\n    {\\n        \\\"default\\\": {\\n            \\\"BACKEND\\\": \\\"django.core.files.storage.FileSystemStorage\\\",\\n        },\\n        \\\"staticfiles\\\": {\\n            \\\"BACKEND\\\": \\\"django.contrib.staticfiles.storage.StaticFilesStorage\\\",\\n        },\\n    }\",\n      \"version\": \"4.2.0\"\n    }\n  ],\n  \"typed_facts\": {\n    \"value_from\": \"{\\n    \\\"default\\\": {\\\"BACKEND\\\": \\\"django.core.files.storage.FileSystemStorage\\\"},\\n    \\\"staticfiles\\\": {\\\"BACKEND\\\": \\\"django.contrib.staticfiles.storage.StaticFilesStorage\\\"}\\n}\",\n    \"value_to\": \"{\\n    \\\"default\\\": {\\\"BACKEND\\\": \\\"django.core.files.storage.FileSystemStorage\\\"},\\n    \\\"staticfiles\\\": {\\\"BACKEND\\\": \\\"django.contrib.staticfiles.storage.StaticFilesStorage\\\"}\\n}\"\n  }\n}",
+  "context": {
+    "E1": {
+      "side": "from",
+      "key": "4.2.0/docs/ref/settings.txt#L2648",
+      "release": "4.2.0",
+      "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+      "applies_to": "4.2.0",
+      "surface": "framework",
+      "heading": "Settings / Core Settings / STORAGES",
+      "text": "Default::\n\n    {\n        \"default\": {\n            \"BACKEND\": \"django.core.files.storage.FileSystemStorage\",\n        },\n        \"staticfiles\": {\n            \"BACKEND\": \"django.contrib.staticfiles.storage.StaticFilesStorage\",\n        },\n    }",
+      "access": "public",
+      "event_release": ""
+    },
+    "E2": {
+      "side": "from",
+      "key": "4.2.0/django/conf/global_settings.py#L283",
+      "release": "4.2.0",
+      "commit": "879e5d587b84e6fc961829611999431778eb9f6a",
+      "applies_to": "4.2.0",
+      "surface": "framework",
+      "heading": "CORE",
+      "text": "STORAGES = {\n    \"default\": {\n        \"BACKEND\": \"django.core.files.storage.FileSystemStorage\",\n    },\n    \"staticfiles\": {\n        \"BACKEND\": \"django.contrib.staticfiles.storage.StaticFilesStorage\",\n    },\n}",
+      "access": "public",
+      "event_release": ""
+    },
+    "E3": {
+      "side": "to",
+      "key": "5.2.0/docs/ref/settings.txt#L2628",
+      "release": "5.2.0",
+      "commit": "9e7cc2b628fe8fd3895986af9b7fc9525034c1b0",
+      "applies_to": "5.2.0",
+      "surface": "framework",
+      "heading": "Settings / Core Settings / STORAGES",
+      "text": "Default::\n\n    {\n        \"default\": {\n            \"BACKEND\": \"django.core.files.storage.FileSystemStorage\",\n        },\n        \"staticfiles\": {\n            \"BACKEND\": \"django.contrib.staticfiles.storage.StaticFilesStorage\",\n        },\n    }",
+      "access": "public",
+      "event_release": ""
+    },
+    "E4": {
+      "side": "to",
+      "key": "5.2.0/django/conf/global_settings.py#L278",
+      "release": "5.2.0",
+      "commit": "9e7cc2b628fe8fd3895986af9b7fc9525034c1b0",
+      "applies_to": "5.2.0",
+      "surface": "framework",
+      "heading": "CORE",
+      "text": "STORAGES = {\n    \"default\": {\n        \"BACKEND\": \"django.core.files.storage.FileSystemStorage\",\n    },\n    \"staticfiles\": {\n        \"BACKEND\": \"django.contrib.staticfiles.storage.StaticFilesStorage\",\n    },\n}",
+      "access": "public",
+      "event_release": ""
+    }
+  },
+  "result": {
+    "status": "verification_failed",
+    "reason": "wrong_release",
+    "claim": null,
+    "citations": []
+  },
+  "trace": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "attempted": true,
+    "quota_seconds": 0.011928399999305839,
+    "http_seconds": 1.1665867000010621,
+    "http_status": 200,
+    "rate_limit": {
+      "x-ratelimit-remaining-requests": 84,
+      "x-ratelimit-remaining-tokens": 6736
+    },
+    "usage": {
+      "prompt_tokens": 912,
+      "completion_tokens": 384,
+      "total_tokens": 1296
+    }
+  },
+  "ledger_after": 16,
+  "diagnostic_attempts": 1
+}

@@ -1,0 +1,80 @@
+{
+  "status": "proposed_awaiting_human_review",
+  "split": "development",
+  "family": "django-use-tz-default",
+  "project": "django",
+  "profile": "public",
+  "questions": {
+    "framework": "What is the default for USE_TZ?",
+    "template": "What does the generated project template set USE_TZ to?"
+  },
+  "facts": [
+    {
+      "release": "4.2.0",
+      "framework": false,
+      "template": true,
+      "framework_evidence": [
+        [
+          "docs/ref/settings.txt",
+          2984
+        ],
+        [
+          "django/conf/global_settings.py",
+          44
+        ]
+      ],
+      "template_evidence": [
+        [
+          "django/conf/project_template/project_name/settings.py-tpl",
+          112
+        ]
+      ],
+      "excluded_for_framework": [
+        [
+          "docs/ref/settings.txt",
+          2988,
+          "future change"
+        ],
+        [
+          "docs/ref/settings.txt",
+          3001,
+          3003,
+          "generated project only"
+        ]
+      ]
+    },
+    {
+      "release": "5.0.0",
+      "framework": true,
+      "template": true,
+      "framework_evidence": [
+        [
+          "docs/ref/settings.txt",
+          2920
+        ],
+        [
+          "django/conf/global_settings.py",
+          44
+        ]
+      ],
+      "template_evidence": [
+        [
+          "django/conf/project_template/project_name/settings.py-tpl",
+          112
+        ]
+      ],
+      "excluded_for_framework": [
+        [
+          "docs/ref/settings.txt",
+          2933,
+          "historical default"
+        ]
+      ]
+    }
+  ],
+  "forbidden_claims": [
+    "A template assignment establishes the framework default.",
+    "A note describing another release establishes the current default."
+  ],
+  "expected_status": "evidence_found"
+}
