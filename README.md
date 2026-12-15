@@ -1,4 +1,4 @@
-# DRIFT: Version-Isolated Evidence and Deterministic Verification Engine
+# DRIFT: Version-Isolated RAG and Deterministic Verification
 
 [![Deterministic CI](https://github.com/ishaannaik2310/drift/actions/workflows/ci.yml/badge.svg)](https://github.com/ishaannaik2310/drift/actions/workflows/ci.yml)
 
