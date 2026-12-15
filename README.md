@@ -38,7 +38,7 @@ Every query resolves an exact shipped release (`4.2.0`, `5.0.0`, or `5.2.0`) and
 The static parser attaches three independent provenance fields to every span: the pinned upstream commit hash, the surface (`framework` defaults, generated `template` settings, or release notes), and the event release when a release note documents an earlier change (`5.1` inside a `5.2.0` file). Candidate generations verify source hashes, FTS5 integrity, and vector bindings before switching in one SQLite compare-and-swap transaction (`0.060 s`). If a newer generation moves a span to `internal`, rollback inspects the current permission seal and refuses to restore an earlier generation that would expose it again.
 
 ![Evidence Search showing BM25 ranked passages for USE_TZ in Django 5.0.0](docs/screenshots/evidence-search.png)
-*Evidence Search resolving `USE_TZ` in Django 5.0.0 (`68.06 ms`), pinned to commit `617bcf61` with exact line and byte spans.*
+*Evidence Search resolving `USE_TZ` in Django 5.0.0 (`22.08 ms`), pinned to commit `617bcf61` with exact line and byte spans.*
 
 ![Verified Answers showing deterministic G3 resolution for USE_TZ in Django 4.2.0](docs/screenshots/verified-answers.png)
 *Verified Answers (`G3`) returning `False` for Django 4.2.0 framework defaults and abstaining when evidence conflicts or falls outside typed facts.*
